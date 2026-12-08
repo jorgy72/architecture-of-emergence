@@ -6,7 +6,9 @@ By Michael Jorgensen (@jorgy72), with ChatGPT / Codex (OpenAI). This project dev
 
 ## Status
 
-Protocol and code prepared before neural evaluation. Results and a revised working paper will be added after the bounded run, including null results, technical failures, and unavailable secondary evidence. This is an exploratory pilot with preregistered comparisons, not an established theory of emergence or a demonstration of general intelligence improvement.
+**Primary pilot completed: no registered benefit in either model.** Across1,536 scored evaluations, correct definitions and an unrelated reasoning seed did not improve the specified task accuracy over the style control. Both models were near chance and strongly biased toward A; internal representation changes did not establish better reasoning. A separately registered copying/retrieval diagnostic follows to investigate the task-usage limitation. It does not alter the primary null result.
+
+The original protocol/code/data were publicly committed before neural evaluation: [registration6b1e501](https://github.com/jorgy72/architecture-of-emergence/commit/6b1e501286f41e77741c294701e1ad8dc8bf04d7). This is a small preregistered synthetic pilot, not an established theory of emergence or a demonstration of general intelligence improvement.
 
 ## Questions
 

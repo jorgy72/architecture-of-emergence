@@ -1,0 +1,18 @@
+{
+  "frozen_utc": "2026-12-08T01:52:29.770505+00:00",
+  "primary_results_known": true,
+  "diagnostic_forwards_before_freeze": 0,
+  "files": {
+    "PREREGISTRATION.md": "9666f01dc49813cb592b8402019c9b4fedb7fcdb6d287082772db798e96dd163",
+    "src/control.py": "efa5d355d62ef5da04bf97e319031aa992eed2c0d74e12882a3f8d5d02a9fc1a",
+    "src/launch.py": "2eb8f2a532f23af5a5c6a8e06d7070640f29a526b6f1bd1701343ece5a08af71",
+    "src/run_model.py": "f330dc4be98d754cca8830d782fc64ab13ee7198f640ab9b55b7c730ca892b6e",
+    "src/verify_control.py": "53bb0d2bd525c416aedea6d1623a7e19a32d8e70ec0ab41150695955419a8519",
+    "data/expected.json": "6bcf90e44cb9c6074cd20357dcbe9720254c71cafce91aa6ed7dca5133c25760",
+    "data/model_manifest.json": "155562db22bfceaa626a5c5391493ff14cd1c72534022115ca4889890d737d84",
+    "data/preflight.json": "2b2c7830ca1aa77727fe960f48ac6ca040a1677937911e83a8deed0dc54c7d04",
+    "data/qwen_encoded.json": "96aa12779a9cdcdf1ad4afb3a225a2686fc65970476e213d3b1beaf8969855f4",
+    "data/separate_preflight.json": "e2c13bc51ef6bdc7b406e7e519a0d394f306d17be4f0c03d263f0c6e926e12de",
+    "data/smol_encoded.json": "2360fa510ce071062e8336f975686933e51ecf4469170201d856e1805ae7cf55"
+  }
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "model": "smol",
+    "available_before_bytes": 2020376576,
+    "gate_GiB": 1.25,
+    "status": "completed",
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 78.40349221229553,
+    "max_sampled_cpu_rss_bytes": 1032634368,
+    "min_sampled_available_bytes": 1043152896
+  },
+  {
+    "model": "qwen",
+    "available_before_bytes": 3536322560,
+    "gate_GiB": 2.25,
+    "status": "completed",
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 68.28223609924316,
+    "max_sampled_cpu_rss_bytes": 1869938688,
+    "min_sampled_available_bytes": 1421721600
+  }
+]

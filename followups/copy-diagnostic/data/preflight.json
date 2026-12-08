@@ -1,0 +1,6 @@
+{
+  "balanced_targets": true,
+  "prompts_per_model": 192,
+  "primary_outcomes_known": true,
+  "copy_labels_intentionally_visible": true
+}

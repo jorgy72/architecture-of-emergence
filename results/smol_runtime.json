@@ -1,0 +1,26 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-360M",
+  "revision": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49",
+  "dtype": "float16",
+  "device": "mps",
+  "batch": 4,
+  "layers": [
+    8,
+    16,
+    24
+  ],
+  "rows": 768,
+  "elapsed_seconds": 75.15507674217224,
+  "peak_cpu_rss_bytes": 1083736064,
+  "max_sampled_mps_allocated_bytes": 723650816,
+  "torch": "2.8.0",
+  "transformers": "4.48.3",
+  "numpy": "2.0.2",
+  "platform": "macOS-26.7.1-arm64-arm-64bit",
+  "instrument": {
+    "repeat_max_logit_error": 0.0,
+    "batch1_max_logit_error": 0.015625,
+    "batch1_predictions_identical": true,
+    "passed": true
+  }
+}

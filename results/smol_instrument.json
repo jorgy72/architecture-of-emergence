@@ -1,0 +1,6 @@
+{
+  "repeat_max_logit_error": 0.0,
+  "batch1_max_logit_error": 0.015625,
+  "batch1_predictions_identical": true,
+  "passed": true
+}

@@ -1,0 +1,14 @@
+{
+  "all_pass": true,
+  "checks": {
+    "separate_labels_and_splits": true,
+    "altered_label_rejected": true,
+    "smol_encoded_controls": true,
+    "qwen_encoded_controls": true,
+    "centered_rdm_offset_control": true,
+    "frozen_inputs_unchanged": true,
+    "smol_predictions_statistics_and_rdms": true,
+    "qwen_predictions_statistics_and_rdms": true
+  },
+  "review": "Separate algorithm, same exposed author; not independent peer review."
+}

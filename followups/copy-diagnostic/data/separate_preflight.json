@@ -1,0 +1,9 @@
+{
+  "all_pass": true,
+  "controls": 3,
+  "worlds": 64,
+  "prompts_per_model": 192,
+  "labels_and_prompt_construction": "separate algorithm checked",
+  "primary_results_changed": false,
+  "independent_reviewer": false
+}
