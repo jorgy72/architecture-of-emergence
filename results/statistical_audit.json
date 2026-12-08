@@ -1,0 +1,30 @@
+{
+  "all_pass": true,
+  "method": "Exact integer dynamic-program sign-flip distribution versus registered Monte Carlo; post-result verification only.",
+  "comparisons": {
+    "smol/definition-style": {
+      "exact_sign_flip_p": 1.0,
+      "registered_monte_carlo_p": 1.0,
+      "absolute_difference": 0.0,
+      "score_or_primary_test_changed": false
+    },
+    "smol/reasoning-style": {
+      "exact_sign_flip_p": 0.375,
+      "registered_monte_carlo_p": 0.37355,
+      "absolute_difference": 0.0014500000000000068,
+      "score_or_primary_test_changed": false
+    },
+    "qwen/definition-style": {
+      "exact_sign_flip_p": 0.7265625,
+      "registered_monte_carlo_p": 0.7236,
+      "absolute_difference": 0.002962499999999979,
+      "score_or_primary_test_changed": false
+    },
+    "qwen/reasoning-style": {
+      "exact_sign_flip_p": 1.0,
+      "registered_monte_carlo_p": 1.0,
+      "absolute_difference": 0.0,
+      "score_or_primary_test_changed": false
+    }
+  }
+}

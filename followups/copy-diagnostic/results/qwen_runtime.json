@@ -1,0 +1,26 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B",
+  "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+  "dtype": "float16",
+  "device": "mps",
+  "batch": 4,
+  "layers": [
+    6,
+    12,
+    18
+  ],
+  "rows": 192,
+  "elapsed_seconds": 12.842530250549316,
+  "peak_cpu_rss_bytes": 2288500736,
+  "max_sampled_mps_allocated_bytes": 988065792,
+  "torch": "2.8.0",
+  "transformers": "4.48.3",
+  "numpy": "2.0.2",
+  "platform": "macOS-26.7.1-arm64-arm-64bit",
+  "instrument": {
+    "repeat_max_logit_error": 0.0,
+    "batch1_max_logit_error": 0.015625,
+    "batch1_predictions_identical": true,
+    "passed": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "status": "descriptive post-result diagnostic; original scores unchanged",
+  "models": {
+    "smol": {
+      "n": 768,
+      "exact_candidate_ties": 4,
+      "absolute_margin_below_0_1": 108
+    },
+    "qwen": {
+      "n": 768,
+      "exact_candidate_ties": 15,
+      "absolute_margin_below_0_1": 185
+    }
+  }
+}

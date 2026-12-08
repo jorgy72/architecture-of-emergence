@@ -1,0 +1,108 @@
+{
+  "smol": {
+    "status": "completed",
+    "conditions": {
+      "seen_example": {
+        "correct": 44,
+        "native_correct": 44,
+        "n": 64,
+        "A_predictions": 48,
+        "by_target": {
+          "A": {
+            "correct": 30,
+            "n": 32
+          },
+          "B": {
+            "correct": 14,
+            "n": 32
+          }
+        }
+      },
+      "explicit_answer": {
+        "correct": 50,
+        "native_correct": 47,
+        "n": 64,
+        "A_predictions": 32,
+        "by_target": {
+          "A": {
+            "correct": 25,
+            "n": 32
+          },
+          "B": {
+            "correct": 25,
+            "n": 32
+          }
+        }
+      },
+      "verbatim": {
+        "correct": 64,
+        "native_correct": 64,
+        "n": 64,
+        "A_predictions": 32,
+        "by_target": {
+          "A": {
+            "correct": 32,
+            "n": 32
+          },
+          "B": {
+            "correct": 32,
+            "n": 32
+          }
+        }
+      }
+    }
+  },
+  "qwen": {
+    "status": "completed",
+    "conditions": {
+      "seen_example": {
+        "correct": 64,
+        "native_correct": 64,
+        "n": 64,
+        "A_predictions": 32,
+        "by_target": {
+          "A": {
+            "correct": 32,
+            "n": 32
+          },
+          "B": {
+            "correct": 32,
+            "n": 32
+          }
+        }
+      },
+      "explicit_answer": {
+        "correct": 64,
+        "native_correct": 63,
+        "n": 64,
+        "A_predictions": 32,
+        "by_target": {
+          "A": {
+            "correct": 32,
+            "n": 32
+          },
+          "B": {
+            "correct": 32,
+            "n": 32
+          }
+        }
+      },
+      "verbatim": {
+        "correct": 64,
+        "native_correct": 64,
+        "n": 64,
+        "A_predictions": 32,
+        "by_target": {
+          "A": {
+            "correct": 32,
+            "n": 32
+          },
+          "B": {
+            "correct": 32,
+            "n": 32
+          }
+        }
+      }
+    }
+  }
+}

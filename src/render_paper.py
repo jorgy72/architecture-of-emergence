@@ -42,7 +42,8 @@ def main():
    t.setStyle(TableStyle([('BACKGROUND',(0,0),(-1,0),colors.HexColor('#e6eff3')),('LINEBELOW',(0,0),(-1,0),.7,BLUE),('VALIGN',(0,0),(-1,-1),'TOP'),('LEFTPADDING',(0,0),(-1,-1),5),('RIGHTPADDING',(0,0),(-1,-1),5),('TOPPADDING',(0,0),(-1,-1),6),('BOTTOMPADDING',(0,0),(-1,-1),6),('ROWBACKGROUNDS',(0,1),(-1,-1),[colors.white,colors.HexColor('#f5f7f8')])]))
    story.extend([t,Spacer(1,12)]);continue
   if line.startswith('!['):
-   path=ROOT/'output/accuracy.png'
+   match=re.search(r'\]\(([^)]+)\)',line)
+   path=(ROOT/'paper'/match.group(1)).resolve() if match else ROOT/'output/accuracy.png'
    if path.exists():
     w,h=ImageReader(str(path)).getSize();story.append(Image(str(path),width=doc.width,height=doc.width*h/w));story.append(Spacer(1,10))
    i+=1;continue

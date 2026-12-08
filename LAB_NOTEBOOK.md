@@ -20,11 +20,11 @@ The two-rule task classes are explicit and four examples identify the target. Mo
 
 ## 5. Experiments run
 
-Preparation only. No neural outcomes yet. Six contexts on128 probes; two contrasts define the behavioral study, and matched-probe RDM diagnostics form the representation study. Protocol/source/data must be frozen before forwards.
+Primary pilot completed: six contexts on128 probes for two models,1,536 scored rows. Public pre-outcome registration 6b1e501. Then a separately registered, explicitly post-result copying/retrieval diagnostic,384 rows, registration0cfedd0. No primary rerun or endpoint changes.
 
 ## 6. Results
 
-Pending execution. All outcomes, including resource gates and failures, must be retained.
+No registered definition or reasoning-seed benefit in either model; all four Holm p-values1.00. Primary constrained accuracy62-66/128 across the relevant contexts, near chance, with strong A bias. Geometry changed without a registered benefit. Copy controls passed64/64 in both models; Qwen also retrieved64/64 seen examples and selected64/64 explicitly supplied labels (63/64 native). Smol seen44/64 and explicit50/64 (47/64 native). Full scores and limits saved.
 
 ## 7. Failed approaches
 
@@ -48,7 +48,7 @@ No benefit if registered paired criteria fail. No replication if either model is
 
 ## 12. Robust findings
 
-Pending model execution. The original essay's1.58 bridge joins different observables without a mechanism;1/f is not a unique criticality diagnostic. The revision must retain those limits.
+Verified numerical context sensitivity is distinct from behavioral benefit. Both model runs and both follow-up runs completed within bounds. Separate algorithms verified labels/splits, frozen inputs, scores, and all primary RDMs. The original numerical/physical bridges remain unsupported. These are pilot observations, not general cognitive findings.
 
 ## 13. Speculative interpretations
 
@@ -60,8 +60,20 @@ Separate information availability, usable task specification, rhetorical framing
 
 ## 15. Next best experiment
 
-Execute the frozen pilot once, after independent-algorithm label/control checks and a public preregistration commit. Review failures before proposing additional work.
+Completed and stopped. A stronger future study needs a preregistered competence gate on separate development items, stronger task-competent models, and new held-out task families. Any live collaboration study requires its own matched interaction budgets. No further neural runs planned or scheduled; later work needs a new protocol.
 
 ## 16. Confidence / remaining uncertainty
 
 Pilot scale only. No comprehensive novelty search or independent reviewer. Source-reading depths and publication references will be preserved in the revised paper's evidence ledger.
+
+## Public registration and execution start
+
+Public registration 6b1e501286f41e77741c294701e1ad8dc8bf04d7 verified before the first model forward. All 18 cached model-file hashes and separate label checks passed. An initial freeze attempt ran before the hash receipt was ready and stopped without creating a manifest or commit; the completed check was then confirmed before freezing. No neural outcomes informed preparation.
+
+## Final interpretation and operational closure
+
+Both primary and diagnostic protocols were publicly committed before their respective forwards. The diagnostic was chosen after known primary outcomes and never treated as confirmatory or as a rescue. All four lifecycles exited 0; no caps/gates stopped them. Neural/loading wall summed 178.78 seconds, highest sampled CPU RSS 1,869,938,688 bytes, lowest sampled available 1,043,152,896 bytes. These monitors do not establish OS isolation or exact GPU peaks. No spending/download/training/edit. Main limitation: no predeclared task-native competence gate; near-chance results cannot decisively test a broader reasoning benefit. Candidate ties/low margins reported descriptively without rescoring. Numerical states contain published synthetic prompts only. Publication scan excludes local paths, private config/original PDF, logs, credentials and unrelated project files. Paper/figures/source/negative results credited to Michael with ChatGPT/Codex.
+
+## Rendering and final audit
+
+Eight-page PDF rendered and all page layouts inspected, with detailed result/figure checks. Poppler emitted a font-configuration warning on its first cold start but completed; repeated presentation renders do not rerun models. Exact sign-flip audit agrees with registered Monte Carlo tests; no scores/test rules changed. All original/diagnostic frozen files remain unchanged. Numerical records and post-result diagnostics clearly distinguished.

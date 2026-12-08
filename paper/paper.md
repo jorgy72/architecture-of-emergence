@@ -8,7 +8,7 @@ Working paper, 8 December 2026. A critical revision of an earlier model-generate
 
 ### Abstract
 
-An attractive synthesis can connect self-organization, neural representations, information geometry, and human-AI interaction without establishing a common mechanism. This revision keeps a narrower question: how do definitions and examples make a task usable to a language model, and how can we distinguish useful changes from changes in style or internal activations? We separate physical reduction, statistical representation, behavioral improvement, and collaboration. Primary research supports task-specific function vectors and methods for comparing relational representations, with important limits concerning format dependence and causality. We correct unsupported numerical and physical bridges in the earlier essay and introduce a preregistered local pilot using familiar synthetic rules. The pilot compares explicit definitions and unrelated reasoning seeds against controls, scores behavior separately from representation change, and preserves negative and unavailable evidence. Across1,536 evaluations, neither context intervention met the registered benefit criterion in either model; both models remained close to chance and strongly favored one answer label. Internal geometry nevertheless changed. These observations limit the present test and cannot establish a general theory of emergence or the value of live human-AI collaboration.
+An attractive synthesis can connect self-organization, neural representations, information geometry, and human-AI interaction without establishing a common mechanism. This revision keeps a narrower question: how do definitions and examples make a task usable to a language model, and how can we distinguish useful changes from changes in style or internal activations? We separate physical reduction, statistical representation, behavioral improvement, and collaboration. Primary research supports task-specific function vectors and methods for comparing relational representations, with important limits concerning format dependence and causality. We correct unsupported numerical and physical bridges in the earlier essay and introduce a preregistered local pilot using familiar synthetic rules. The pilot compares explicit definitions and unrelated reasoning seeds against controls, scores behavior separately from representation change, and preserves negative and unavailable evidence. Across 1,536 evaluations, neither context intervention met the registered benefit criterion in either model; both models remained close to chance and strongly favored one answer label. Internal geometry nevertheless changed. These observations limit the present test and cannot establish a general theory of emergence or the value of live human-AI collaboration.
 
 ### 1. A definition makes a question answerable
 
@@ -79,24 +79,34 @@ The protocol, data, encodings, analysis, and verification code were frozen befor
 ### 7. Results
 
 <!-- RESULTS_START -->
-Both models completed all768 registered prompts, for1,536 scored evaluations on128 shared probes. No resource gate or stopping cap was triggered. Both repeat and batch-size checks passed; maximum observed batch1-versus-batch4 candidate-logit discrepancy was0.015625. Separate label, prediction, aggregate, frozen-file, and RDM checks passed.
+Both models completed all 768 registered prompts, for 1,536 scored evaluations on 128 shared probes. No resource gate or stopping cap was triggered. Both repeat and batch-size checks passed; maximum observed batch-1-versus-batch-4 candidate-logit discrepancy was 0.015625. Separate label, prediction, aggregate, frozen-file, and RDM checks passed. A post-result exact sign-flip calculation agreed with the registered Monte Carlo tests within sampling error; original tests and scores were retained.
 
 | Model | Style | Correct definition | Unrelated reasoning seed | No-prefix baseline |
 |---|---|---|---|---|
 | SmolLM2-360M |65/128|65/128|62/128|64/128|
 | Qwen2.5-0.5B |66/128|64/128|65/128|63/128|
 
-These are constrained A/B counts. Native immediate-token correct counts happened to be identical in every condition; average probability on the two candidates ranged from0.773 to0.956. Conditional scores should still not be conflated with unrestricted multi-token answering.
+These are constrained A/B counts. Native immediate-token correct counts happened to be identical in every condition; average probability on the two candidates ranged from 0.773 to 0.956. Conditional scores should still not be conflated with unrestricted multi-token answering.
 
-The definition-minus-style gain was0.00percentage points for Smol (95% world-bootstrap interval[-3.91,3.91]) and-1.56points for Qwen ([-6.25,2.34]). The reasoning-minus-style gain was-2.34points for Smol ([-5.47,0.78]) and-0.78points for Qwen ([-4.69,3.12]). All four Holm-adjusted p-values were1.0000. Neither individual nor replicated registered benefit was observed. These estimates do not establish that the interventions never help elsewhere.
+The definition-minus-style gain was 0.00 percentage points for Smol (95% world-bootstrap interval [-3.91, 3.91]) and -1.56 points for Qwen ([-6.25, 2.34]). The reasoning-minus-style gain was -2.34 points for Smol ([-5.47, 0.78]) and -0.78 points for Qwen ([-4.69, 3.12]). All four Holm-adjusted p-values were 1.0000. Neither individual nor replicated registered benefit was observed. These estimates do not establish that the interventions never help elsewhere.
 
-The models showed a strong A-label preference:124/128 no-prefix Smol predictions and113/128 no-prefix Qwen predictions were A, despite balanced correct labels. The conflicting definition changed eight predictions relative to style in each model, but yielded65/128 and64/128 correct against the original rule. This provides no clear evidence of reliable rule use or reliable following of the opposite definition.
+The models showed a strong A-label preference: 124/128 no-prefix Smol predictions and 113/128 no-prefix Qwen predictions were A, despite balanced correct labels. The conflicting definition changed eight predictions relative to style in each model, but yielded 65/128 and 64/128 correct against the original rule. This provides no clear evidence of reliable rule use or reliable following of the opposite definition.
 
-Internal states changed. At the last sampled block (Smol24,Qwen18), a neutral prefix shifted the mean activation by1.23 and1.09times each model's no-prefix probe spread. Centered RDM correlations with no-prefix baseline were0.946 and0.938 for the reasoning condition, and0.963 and0.959 for style. Relations changed while remaining substantially correlated. The no-prefix comparison also changes position and padding; these quantities do not isolate reasoning-specific content or demonstrate a causal mechanism.
+Internal states changed. At the last sampled block (Smol 24, Qwen 18), a neutral prefix shifted the mean activation by 1.23 and 1.09 times each model's no-prefix probe spread. Centered RDM correlations with no-prefix baseline were 0.946 and 0.938 for the reasoning condition, and 0.963 and 0.959 for style. Relations changed while remaining substantially correlated. The no-prefix comparison also changes position and padding; these quantities do not isolate reasoning-specific content or demonstrate a causal mechanism.
 
-![Accuracy by context](../output/accuracy.png)
+![Registered primary effects](../output/primary-effects.png)
 
-The observed combination is context sensitivity without a registered performance benefit, on a task format these small base models used poorly. Near-chance accuracy and label bias substantially limit the test of any broader cognitive hypothesis. A separately registered post-result copying/retrieval diagnostic is reported below when completed; it does not replace these outcomes.
+The observed combination is context sensitivity without a registered performance benefit, on a task format these small base models used poorly. Near-chance accuracy and label bias substantially limit the test of any broader cognitive hypothesis. A separately registered post-result diagnostic tested copying and retrieval in 384 additional prompts, using unchanged model-runner code. Its public registration disclosed the already-known primary outcomes. Each control contained or repeated the answer in some form; none was a new reasoning test.
+
+| Model | Seen-example retrieval | Explicitly supplied label | Verbatim continuation |
+|---|---|---|---|
+| SmolLM2-360M |44/64|50/64|64/64|
+| Qwen2.5-0.5B |64/64|64/64|64/64|
+
+The table gives constrained-choice counts. Native immediate-token counts for the explicitly supplied-label control were 47/64 for Smol and 63/64 for Qwen; the other native counts matched constrained counts. These diagnostics show that both models can produce both labels in an easy copying setting, and that Qwen can retrieve a repeated demonstration in this format. They do not identify a unique cause of the primary failure or convert it into a positive context effect.
+
+Across the four model lifecycles, neural execution plus loading took approximately 179 seconds. No resource gate or cap stopped a run. The highest sampled CPU RSS was 1.87 GB, and the lowest sampled system-available memory was 1.04 GB; these are sampled observations, not exact unified-memory/GPU peaks or OS isolation. There was no paid inference, new model download, or weight editing.
+
 
 <!-- RESULTS_END -->
 
@@ -112,13 +122,15 @@ A future test of relational inquiry should compare a human and model jointly ref
 
 ### 9. Limits and scope
 
-The investigation uses selected primary sources and targeted methods inspection, not a systematic review or comprehensive novelty search. The pilot is small, synthetic, and sensitive to its language, familiar operations, prefix padding, tokenization, and low-precision hardware. Candidate-restricted scoring may look substantially better than native text continuation; both must be visible. A context can alter format or answer bias rather than reasoning. The available controls reduce some ambiguities and leave others.
+The investigation uses selected primary sources and targeted methods inspection, not a systematic review or comprehensive novelty search. The pilot is small, synthetic, and sensitive to its language, familiar operations, prefix padding, tokenization, and low-precision hardware. A post-result numerical diagnostic found four exact candidate-logit ties in Smol and 15 in Qwen; 108/768 and 185/768 choices respectively had an absolute logit margin below 0.1. The declared A tie rule and fp16 arithmetic therefore matter for some individual decisions; scores were not changed or recomputed under a new rule. Candidate-restricted scoring may look substantially better than native text continuation; both must be visible. A context can alter format or answer bias rather than reasoning. This pilot did not preregister a task-competence gate on separate development items. Its numerical controls validate the instrument rather than the models' ability to use the task specification. That omission substantially limits interpretation of the near-chance behavioral results. A stronger study should freeze a separate competence gate before its main evaluation. The available controls reduce some ambiguities and leave others.
+
+The reasoning seed is one short two-step category inference, not an extended transcript of sophisticated reasoning. This affordable pilot therefore does not instantiate the strongest version of the earlier essay's proposal.
 
 The same exposed assistant prepared the experiment, interpreted it, and wrote a separate-algorithm verifier. Algorithmic agreement is useful for detecting bookkeeping mistakes but is not independent scientific review. No claim about consciousness, universal criticality, biological synchronization, or a new mathematical discovery follows. The project is a reproducible investigation of a narrow question, open to correction.
 
 ### 10. Evidence access and attribution
 
-For [1], we inspected causal intervention methods, models, task definitions, portability results, and selected controls; no code reproduction. For [2], we inspected methods 2.1, results 2.2, and steering 3.1-3.2, not every supplement. For [3], we inspected RDM definitions, comparison methods, and a same-stimulus example. For [4-7], the central factual statements here are limited to inspected primary abstracts and publication records; full methods were not audited. Full-text access failures are recorded in the source ledger. Model identities/revisions[8,9] were checked against primary model cards and cached file hashes.
+For [1], we inspected causal intervention methods, models, task definitions, portability results, and selected controls; no code reproduction. For [2], we inspected methods 2.1, results 2.2, and steering 3.1-3.2, not every supplement. For [3], we inspected RDM definitions, comparison methods, and a same-stimulus example. For [4-7], the central factual statements here are limited to inspected primary abstracts and publication records; full methods were not audited. Full-text access failures are recorded in the source ledger. Model identities/revisions [8,9] were checked against primary model cards and cached file hashes.
 
 Michael supplied the original essay and the research direction. ChatGPT / Codex prepared the revision, code, experiments, and analysis under his direction. The runtime model identifier is not independently verified. The earlier essay's generating model is unknown. Credit for existing findings remains with the cited authors and model developers.
 
@@ -128,16 +140,16 @@ Michael supplied the original essay and the research direction. ChatGPT / Codex 
 
 [2] Opielka G, Rosenbusch H, Stevenson CE. Causality != Invariance: Function and Concept Vectors in LLMs. ICLR 2026; arXiv:2602.22424v1. https://arxiv.org/abs/2602.22424
 
-[3] Kriegeskorte N, Mur M, Bandettini P. Representational similarity analysis - connecting the branches of systems neuroscience. Frontiers in Systems Neuroscience2:4,2008. https://doi.org/10.3389/neuro.06.004.2008
+[3] Kriegeskorte N, Mur M, Bandettini P. Representational similarity analysis - connecting the branches of systems neuroscience. Frontiers in Systems Neuroscience 2:4, 2008. https://doi.org/10.3389/neuro.06.004.2008
 
-[4] Li Y, Michaud EJ, Baek DD, Engels J, Sun X, Tegmark M. The Geometry of Concepts: Sparse Autoencoder Feature Structure. Entropy27(4):344,2025. https://doi.org/10.3390/e27040344
+[4] Li Y, Michaud EJ, Baek DD, Engels J, Sun X, Tegmark M. The Geometry of Concepts: Sparse Autoencoder Feature Structure. Entropy 27(4):344, 2025. https://doi.org/10.3390/e27040344
 
-[5] Zhang X, Phi N, Li Q, et al. Inter-brain neural dynamics in biological and artificial intelligence systems. Nature645:991-1001,2025. https://doi.org/10.1038/s41586-025-09196-4
+[5] Zhang X, Phi N, Li Q, et al. Inter-brain neural dynamics in biological and artificial intelligence systems. Nature 645:991-1001, 2025. https://doi.org/10.1038/s41586-025-09196-4
 
-[6] Kurz FT, Aon MA, Schlemmer HP, Jende JME, O'Rourke B, Armoundas AA. Fractal dynamics of individual mitochondrial oscillators measure local inter-mitochondrial coupling. Biophysical Journal122(8):1459-1469,2023. https://doi.org/10.1016/j.bpj.2023.03.011
+[6] Kurz FT, Aon MA, Schlemmer HP, Jende JME, O'Rourke B, Armoundas AA. Fractal dynamics of individual mitochondrial oscillators measure local inter-mitochondrial coupling. Biophysical Journal 122(8):1459-1469, 2023. https://doi.org/10.1016/j.bpj.2023.03.011
 
-[7] Bedard C, Kroeger H, Destexhe A. Does the1/f frequency scaling of brain signals reflect self-organized critical states? Physical Review Letters97:118102,2006. https://doi.org/10.1103/PhysRevLett.97.118102
+[7] Bedard C, Kroeger H, Destexhe A. Does the 1/f frequency scaling of brain signals reflect self-organized critical states? Physical Review Letters 97:118102, 2006. https://doi.org/10.1103/PhysRevLett.97.118102
 
 [8] HuggingFaceTB. SmolLM2-360M model card and weights, revision f8027fd0eaeea54caa13c31d31b9fdc459c38b49. https://huggingface.co/HuggingFaceTB/SmolLM2-360M/tree/f8027fd0eaeea54caa13c31d31b9fdc459c38b49
 
-[9] Qwen. Qwen2.5-0.5B model card and weights, revision060db6499f32faf8b98477b0a26969ef7d8b9987. https://huggingface.co/Qwen/Qwen2.5-0.5B/tree/060db6499f32faf8b98477b0a26969ef7d8b9987
+[9] Qwen. Qwen2.5-0.5B model card and weights, revision 060db6499f32faf8b98477b0a26969ef7d8b9987. https://huggingface.co/Qwen/Qwen2.5-0.5B/tree/060db6499f32faf8b98477b0a26969ef7d8b9987

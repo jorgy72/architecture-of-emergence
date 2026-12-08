@@ -1,0 +1,9 @@
+{
+  "all_pass": true,
+  "checks": {
+    "smol_counts_and_logits": true,
+    "qwen_counts_and_logits": true
+  },
+  "frozen_inputs_unchanged": true,
+  "review": "Same exposed author; count/logit checks, not independent review."
+}
