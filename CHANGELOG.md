@@ -21,3 +21,5 @@ Results, failures, resource gates, and any post-freeze technical amendments are 
 - Prepared a separate, explicitly post-result Hugging Face larger-model protocol, native-chat scoring, development competence/headroom gates, pinned inputs, and bounded cloud submission. No larger-model forwards or GPU job yet; compute approval pending. Original primary/diagnostic protocols and results preserved.
 
 - Larger-model compute approved. First L4 attempt failed in its hardware queue without model loading/forwards; explicit prospective infrastructure amendment changes hardware to A10G-large with shorter limits under the same cumulative cap. Scientific freeze unchanged.
+
+- A10G attempt closed: Mistral completed 128 development predictions but failed competence (36/64 style, 37/64 definition). Qwen stopped during instrumentation after a generation-default override activated sampling contrary to the protocol. No main comparisons ran. Preserved all available records, verification, lifecycle/cost receipts and a separately tested candidate API correction; no corrected cloud retry. Original paper, scores and all three scientific freezes unchanged.

@@ -1,0 +1,59 @@
+{
+  "scope": "Post-result deployment diagnosis; not a registered task result.",
+  "source_url": "https://github.com/huggingface/transformers/blob/v4.57.3/src/transformers/generation/utils.py#L1756-L1808",
+  "inspection_depth": "Read installed 4.57.3 generation configuration merge branch and official versioned source; fetched both pinned generation_config.json files; tested the actual API on a 17,520-parameter randomly initialized CPU Qwen3 model.",
+  "model_generation_configs": [
+    {
+      "model": "qwen8",
+      "url": "https://huggingface.co/Qwen/Qwen3-8B/resolve/b968826d9c46dd6066d109eabc6255188de91218/generation_config.json",
+      "sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+      "config": {
+        "bos_token_id": 151643,
+        "do_sample": true,
+        "eos_token_id": [
+          151645,
+          151643
+        ],
+        "pad_token_id": 151643,
+        "temperature": 0.6,
+        "top_k": 20,
+        "top_p": 0.95,
+        "transformers_version": "4.51.0"
+      }
+    },
+    {
+      "model": "mistral7",
+      "url": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3/resolve/c170c708c41dac9275d15a8fff4eca08d52bab71/generation_config.json",
+      "sha256": "b4669f1b8f4185324bd9b12a69e85a1ad2289bc48111ef739cfaaea3bba6b0a9",
+      "config": {
+        "_from_model_config": true,
+        "bos_token_id": 1,
+        "eos_token_id": 2,
+        "transformers_version": "4.42.0.dev0"
+      }
+    }
+  ],
+  "observed_cloud_warning_overrides": {
+    "model": "qwen8",
+    "do_sample": true,
+    "temperature": 0.6,
+    "top_k": 20,
+    "top_p": 0.95,
+    "bos_token_id": 151643
+  },
+  "observed_exception": {
+    "type": "ValueError",
+    "message": "Out of range float values are not JSON compliant",
+    "location": "emit(qwen8_instrument.json), before development predictions"
+  },
+  "confirmed": "The supplied GenerationConfig(do_sample=False) was merged with Qwen model sampling defaults. It did not implement registered greedy generation. Mistral model defaults predate the merge condition and did not activate sampling.",
+  "inferred_failure_chain": "Sampling processors can set excluded candidate scores to negative infinity; candidate error/probability calculations can then become non-finite and fail strict JSON encoding. Reproduced on a tiny random CPU model; original Qwen control scores were not persisted, so the exact original non-finite value is unavailable.",
+  "corrective_patch": "diagnostics/greedy_generation.patch",
+  "corrective_patch_sha256": "0b48eb7a68fc7428dbbc626d8fdeb733e2bea4d86873c5625e5b35e170488119",
+  "candidate_runner_compiles": true,
+  "local_regression_all_pass": true,
+  "corrected_pretrained_or_GPU_run": false,
+  "original_runner_sha256": "31ab05e8dd07985ee7ddb91bd6aba83702b6a9e87c99e70cf2bc8a476c3a4cde",
+  "complete_private_log_sha256": "7962c62b0db48bf6ae7b669c00cc7db90940ffe260f7ffa2c1a6bb597822fc73",
+  "next_run_requirement": "A new prospective registration and separately confirmed compute scope; this attempted experiment is closed without a third submission."
+}

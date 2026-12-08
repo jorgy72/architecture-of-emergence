@@ -22,3 +22,20 @@ This is a skeptical self-review and separate-algorithm verification by the same 
 | Literature | Selected primary sources, reading depth and access failures in paper/EVIDENCE_LEDGER.md. No systematic coverage or novelty claim. |
 
 The paper, protocol, raw records, figures and verification results travel together. A future study should establish competence on separate development items, then freeze new held-out questions before testing broader transfer or live collaboration.
+
+## Larger-model follow-up audit
+
+The table above describes the completed original study and diagnostic. The separately registered cloud follow-up has a different, incomplete scientific outcome:
+
+| Issue | Evidence / disposition |
+|---|---|
+| Registration | All 21 files unchanged from public commit 0f99318, before larger-model forwards. |
+| Hardware deviation | Initial L4 queue failure followed by one A10G-large allocation, publicly amended before neural results. Cumulative cap US$0.50; conservative lifecycle reserve US$0.16, exact invoice unavailable. |
+| Mistral | 128 development records collected with SHA256 checks, decoded and verified. Native scores 36/64 style and 37/64 definition fail registered competence thresholds; no main predictions. |
+| Instrument | Mistral repeated controls exact, batch-1 discrepancy 0.21875 with identical control decisions, within the declared 0.25 tolerance. This is not a global BF16 error bound. |
+| Qwen runner bug | Model sampling defaults overrode supplied greedy settings; failed strict JSON instrument serialization. No usable development score. Failure preserved, not scored as zero. |
+| Correction | Separate post-result random CPU model reproduced the default override and verified explicit greedy API flags. Candidate patch preserved; no corrected 8B/GPU run. Frozen buggy source retained. |
+| Interpretation | Both main fields are null; no main effect estimate or scientific null. Replication booleans mean criterion not established. No model/prompt/threshold/score rescue. |
+| Cleanup | Both platform jobs terminal; active-job list empty. No third submission, credit purchase, subscription change, training, weight edit or schedule. |
+
+The [full follow-up report](followups/hf-larger-models/RESULTS.md) links raw development records, deployment diagnosis, algorithmic verification and the correction check. These are checks by the same exposed author, not independent peer review. The original paper and numerical results were not rewritten.

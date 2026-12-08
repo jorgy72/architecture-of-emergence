@@ -1,0 +1,45 @@
+{
+  "models": {
+    "qwen8": {
+      "gate": null,
+      "main": null
+    },
+    "mistral7": {
+      "gate": {
+        "scores": {
+          "style": {
+            "correct": 36,
+            "n": 64,
+            "by_family": {
+              "comparison": 9,
+              "parity": 10,
+              "boundary": 9,
+              "length": 8
+            },
+            "invalid": 0
+          },
+          "definition": {
+            "correct": 37,
+            "n": 64,
+            "by_family": {
+              "comparison": 8,
+              "parity": 10,
+              "boundary": 10,
+              "length": 9
+            },
+            "invalid": 2
+          }
+        },
+        "competence_pass": false,
+        "headroom_pass": true,
+        "main_authorized_by_protocol": false
+      },
+      "main": null
+    }
+  },
+  "status": "behavioral follow-up; not a causal test of size or fresh task-family generalization",
+  "replicated_benefit": {
+    "definition-style": false,
+    "reasoning-style": false
+  }
+}

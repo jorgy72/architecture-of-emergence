@@ -1,0 +1,26 @@
+{
+  "scope": "Post-result software check on a randomly initialized CPU model; no benchmark prompts, pretrained weights, GPU, or paid inference.",
+  "torch": "2.8.0",
+  "transformers": "4.57.3",
+  "random_seed": 2026120805,
+  "device": "cpu",
+  "parameters": 17520,
+  "model_weights_downloaded": false,
+  "original_default_override_reproduced": true,
+  "original_generation_mode": "sample",
+  "original_sampling_scores_include_negative_infinity": true,
+  "nonfinite_json_failure_reproduced": true,
+  "corrected_generate_kwargs": {
+    "use_model_defaults": false,
+    "do_sample": false
+  },
+  "corrected_generation_mode": "greedy_search",
+  "corrected_scores_finite": true,
+  "corrected_first_token_matches_argmax": true,
+  "corrected_repeated_outputs_and_first_scores_identical": true,
+  "registered_and_model_configs_unchanged": true,
+  "generation_prepare_source_sha256": "fbd277c3bc70bcc944dee222b653e0702234bdeebb8826d19e9613997db9f6ef",
+  "check_source_sha256": "aeef6d97a88b9c434a96f6791b0380a34a8c2f3510d58820d8dd1922a0f6ea84",
+  "all_pass": true,
+  "limitation": "Does not validate Qwen3-8B on CUDA/BF16, batch invariance, task competence, or a context benefit; no corrected cloud run was made."
+}

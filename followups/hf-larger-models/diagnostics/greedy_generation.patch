@@ -1,0 +1,22 @@
+--- a/src/cloud_run.py
++++ b/src/cloud_run.py
+@@ -67,6 +67,8 @@
+    if pad is None:
+     pad = eos[0] if isinstance(eos, list) else eos
+    config = GenerationConfig(do_sample=False, max_new_tokens=4, repetition_penalty=1.0, no_repeat_ngram_size=0, eos_token_id=eos, pad_token_id=pad, use_cache=True)
++   effective, _ = model._prepare_generation_config(config, use_model_defaults=False, do_sample=False)
++   assert effective.do_sample is False and effective.get_generation_mode().value == 'greedy_search'
+    extra = {'logits_to_keep': 1} if 'logits_to_keep' in inspect.signature(model.forward).parameters else {}
+    rows = json.loads((ROOT / f'data/{name}_encoded.json').read_text())
+ 
+@@ -78,8 +80,9 @@
+     for j, r in enumerate(batch):
+      ids[j, -len(r['ids']):] = torch.tensor(r['ids'], device='cuda')
+      mask[j, -len(r['ids']):] = 1
+-    out = model.generate(input_ids=ids, attention_mask=mask, generation_config=config, return_dict_in_generate=True, output_scores=True, **extra)
++    out = model.generate(input_ids=ids, attention_mask=mask, generation_config=config, use_model_defaults=False, do_sample=False, return_dict_in_generate=True, output_scores=True, **extra)
+     logits = out.scores[0].float()
++    assert torch.isfinite(logits).all().item(), 'Non-finite first-step logits; no behavioral score'
+     logz = torch.logsumexp(logits, dim=-1)
+     cand = torch.tensor([[r['candidate_ids']['A'], r['candidate_ids']['B']] for r in batch], device='cuda')
+     two = logits.gather(1, cand).cpu().numpy().astype(float)

@@ -1,0 +1,75 @@
+{
+  "scope": "Post-result descriptive development audit only. No context-effect test or corrected score.",
+  "model": "mistral7",
+  "conditions": {
+    "style": {
+      "n": 64,
+      "native_correct": 36,
+      "constrained_correct": 32,
+      "native_choices": {
+        "A": 38,
+        "B": 26
+      },
+      "constrained_choices": {
+        "A": 34,
+        "B": 30
+      },
+      "by_target_native_correct": {
+        "A": 21,
+        "B": 15
+      },
+      "by_family_native_correct": {
+        "comparison": 9,
+        "parity": 10,
+        "boundary": 9,
+        "length": 8
+      },
+      "median_first_step_candidate_mass": 6.868160198791884e-06,
+      "candidate_margins_below_0_25": 4,
+      "invalid_outputs": []
+    },
+    "definition": {
+      "n": 64,
+      "native_correct": 37,
+      "constrained_correct": 35,
+      "native_choices": {
+        "A": 37,
+        "B": 25,
+        "INVALID": 2
+      },
+      "constrained_choices": {
+        "A": 37,
+        "B": 27
+      },
+      "by_target_native_correct": {
+        "A": 22,
+        "B": 15
+      },
+      "by_family_native_correct": {
+        "comparison": 8,
+        "parity": 10,
+        "boundary": 10,
+        "length": 9
+      },
+      "median_first_step_candidate_mass": 1.2415771379892249e-05,
+      "candidate_margins_below_0_25": 2,
+      "invalid_outputs": [
+        {
+          "id": "dev-boundary-00-0",
+          "generated_text": "A (since the"
+        },
+        {
+          "id": "dev-boundary-06-0",
+          "generated_text": "A (since the"
+        }
+      ]
+    }
+  },
+  "main_evaluations": 0,
+  "thresholds_correct_of_64": {
+    "style_minimum": 55,
+    "definition_minimum": 58,
+    "style_headroom_maximum": 60
+  },
+  "style_each_family_minimum_correct_of_16": 12
+}

@@ -1,0 +1,15 @@
+{
+  "all_pass": true,
+  "checks": {
+    "labels_splits_counterbalances": true,
+    "altered_label_rejected": true,
+    "dev_main_query_disjoint": true,
+    "original_benchmark_copies": true,
+    "qwen8_encoded": true,
+    "mistral7_encoded": true,
+    "mistral7_dev_records": true,
+    "mistral7_gate": true,
+    "freeze_unchanged": true
+  },
+  "review": "Separate algorithm by same exposed assistant; not independent review."
+}

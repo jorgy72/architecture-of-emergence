@@ -1,0 +1,50 @@
+{
+  "approved_total_cap_USD": 0.5,
+  "registration_commit": "0f99318c27b6064163b27352f24600960d4e7b20",
+  "infrastructure_amendment_commit": "6540cbb93edc50177970c5e99bda6e24d91d5680",
+  "attempts": [
+    {
+      "job_id": "6b176cecee3e16bc21b3e472",
+      "url": "https://huggingface.co/jobs/Jorgy72/6b176cecee3e16bc21b3e472",
+      "flavor": "l4x1",
+      "created_at": "2026-12-08T02:35:24.833Z",
+      "terminal_status": "ERROR",
+      "terminal_observed_utc": "2026-12-08T02:40:55Z",
+      "reason": "Hardware scheduling timed out; no machine allocated, logs or model forwards.",
+      "conservative_whole_lifecycle_cost_reserve_USD": 0.08
+    },
+    {
+      "job_id": "6b176f2fd4e4160c761f77f7",
+      "url": "https://huggingface.co/jobs/Jorgy72/6b176f2fd4e4160c761f77f7",
+      "flavor": "a10g-large",
+      "created_at": "2026-12-08T02:45:03.875Z",
+      "finished_at": "2026-12-08T02:46:36.410Z",
+      "terminal_status": "COMPLETED",
+      "terminal_observed_utc": "2026-12-08T02:47:03Z",
+      "timeout_seconds": 720,
+      "scheduling_timeout_seconds": 300,
+      "secret_names": [],
+      "scientific_status": {
+        "qwen8": "Software/instrument failure before development records; no usable score.",
+        "mistral7": "128 development records; failed competence gate; no main evaluation."
+      },
+      "conservative_whole_lifecycle_cost_reserve_USD": 0.08
+    }
+  ],
+  "conservative_combined_cost_reserve_USD": 0.16,
+  "cost_method": "Conservatively reserve US$0.08 for each complete creation-to-terminal-observation lifecycle, including non-billable queue time. L4 observed <6 minutes at US$0.80/hour; A10G-large observed <2 minutes at US$1.50/hour, with extra rounding/startup room. This is a lifecycle-based estimate, not an invoice.",
+  "pricing_source": "https://huggingface.co/docs/hub/jobs-pricing",
+  "exact_invoice_or_remaining_credit_visible": false,
+  "active_job_check": {
+    "observed_utc": "2026-12-08T02:53:45Z",
+    "tool_operation": "ps",
+    "active_jobs_returned": 0
+  },
+  "additional_submissions_after_scientific_outcomes": 0,
+  "credit_purchase": false,
+  "subscription_change": false,
+  "training": false,
+  "weight_edit": false,
+  "schedule_created": false,
+  "interpretation": "Platform COMPLETED does not imply a completed scientific comparison. Both models have main=null."
+}

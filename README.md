@@ -12,7 +12,7 @@ The original protocol/code/data were publicly committed before neural evaluation
 
 ## Larger-model follow-up
 
-A [separate Hugging Face follow-up](followups/hf-larger-models/README.md) is prepared for Qwen3-8B and Mistral-7B-Instruct-v0.3, with development competence and ceiling gates. Compute is approved within a US$0.50 total cap. The initial L4 allocation timed out before inference; a prospective infrastructure amendment permits one A10G allocation with shorter limits. The completed primary pilot and paper retain their original results. This changes more than model size and is not a clean size comparison.
+A [separate Hugging Face follow-up](followups/hf-larger-models/RESULTS.md) loaded Qwen3-8B and Mistral-7B-Instruct-v0.3 on an A10G GPU after an initial L4 queue failure. Mistral completed 128 development predictions but failed the competence gate (style 36/64; definition 37/64). Qwen stopped on a runner configuration bug before its development screen; a local API regression check and candidate correction are preserved. **No larger-model main comparison ran, so the context-effect hypothesis remains untested in this follow-up.** Both jobs ended within the approved US$0.50 cap by conservative lifecycle estimates; exact billing is unavailable. Original paper and scores are unchanged. This changes more than model size and is not a clean size comparison.
 
 ## Questions
 
@@ -66,7 +66,7 @@ After results are published, `python src/analyze.py` and `python src/verify.py` 
 
 Constrained A/B selection and native immediate-token accuracy are reported separately. The tasks use familiar comparisons, parity, character positions, and string length; success is not evidence that a model acquired a new general capability. A geometry change is not a reasoning benefit. The static-prefix experiment does not test live human-AI collaboration. Verification uses a separate algorithm by the same exposed author, not independent peer review.
 
-No spending, training, weight editing, new model download, or external inference service is used. Original essay preserved locally by the hash in `data/original_provenance.json`.
+The original small-model pilot used cached weights and local compute, with no spending, training or weight editing. The separate larger-model follow-up used approved Hugging Face GPU compute and downloaded its public weights only in the cloud. Original essay preserved locally by the hash in `data/original_provenance.json`.
 
 ## Neural reproduction in a fresh directory
 

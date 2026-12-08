@@ -77,3 +77,12 @@ Both primary and diagnostic protocols were publicly committed before their respe
 ## Rendering and final audit
 
 Eight-page PDF rendered and all page layouts inspected, with detailed result/figure checks. Poppler emitted a font-configuration warning on its first cold start but completed; repeated presentation renders do not rerun models. Exact sign-flip audit agrees with registered Monte Carlo tests; no scores/test rules changed. All original/diagnostic frozen files remain unchanged. Numerical records and post-result diagnostics clearly distinguished.
+
+
+## Larger-model follow-up closed — 8 December 2026 UTC
+
+The separate publicly preregistered Hugging Face attempt loaded Qwen3-8B and Mistral-7B-Instruct-v0.3 on an A10G-large after a prospectively amended L4 queue failure. Mistral completed 128 development predictions but failed competence: 36/64 style, 37/64 definition, below registered 55/64 and 58/64. Qwen failed instrument serialization before its development screen: model-specific generation defaults had overridden requested greedy generation and activated sampling. No main comparisons ran; missing results are not scientific nulls.
+
+Preserved raw Mistral records, instrument/gate decisions, runtime receipts, frozen analysis and separate decoded verification, plus full failure diagnosis. A tiny random CPU Qwen3 regression check reproduced the generation override and verified explicit greedy flags; candidate correction kept separate from the frozen runner, with no corrected pretrained/GPU run. All original, diagnostic and larger-follow-up frozen files remain unchanged. The original paper and scores are untouched.
+
+Both paid jobs are terminal; final active list empty. Conservative combined lifecycle allowance US$0.16 under the approved US$0.50 cap; exact invoice/balance unavailable. No third submission, post-outcome retry, top-up, subscription, training, weight edit or schedule. Stop under the declared limit. Results and limits are in followups/hf-larger-models/RESULTS.md. Any future corrected cloud study needs a new prospective registration and confirmed compute scope.
