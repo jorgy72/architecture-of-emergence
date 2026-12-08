@@ -1,0 +1,8 @@
+.local.json
+private/
+logs/
+__pycache__/
+*.pyc
+.DS_Store
+.mplcache/
+output/rendered/

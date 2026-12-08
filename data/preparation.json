@@ -1,0 +1,29 @@
+{
+  "seed": 20261208,
+  "worlds": 64,
+  "probes": 128,
+  "conditions": [
+    "baseline",
+    "neutral",
+    "style",
+    "definition",
+    "misleading",
+    "reasoning"
+  ],
+  "models": {
+    "smol": {
+      "rows": 768,
+      "min_tokens": 91,
+      "max_tokens": 216,
+      "prefix_tokens": 96,
+      "tokenizer_class": "GPT2TokenizerFast"
+    },
+    "qwen": {
+      "rows": 768,
+      "min_tokens": 87,
+      "max_tokens": 211,
+      "prefix_tokens": 96,
+      "tokenizer_class": "Qwen2TokenizerFast"
+    }
+  }
+}

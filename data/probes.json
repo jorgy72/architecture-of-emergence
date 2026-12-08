@@ -1,0 +1,1218 @@
+[
+  {
+    "id": "comparison-00-0",
+    "world": "comparison-00",
+    "family": "comparison",
+    "input": [
+      76,
+      93
+    ],
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "comparison-00-1",
+    "world": "comparison-00",
+    "family": "comparison",
+    "input": [
+      95,
+      70
+    ],
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "comparison-01-0",
+    "world": "comparison-01",
+    "family": "comparison",
+    "input": [
+      60,
+      95
+    ],
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "comparison-01-1",
+    "world": "comparison-01",
+    "family": "comparison",
+    "input": [
+      39,
+      27
+    ],
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "comparison-02-0",
+    "world": "comparison-02",
+    "family": "comparison",
+    "input": [
+      52,
+      51
+    ],
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "comparison-02-1",
+    "world": "comparison-02",
+    "family": "comparison",
+    "input": [
+      20,
+      54
+    ],
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "comparison-03-0",
+    "world": "comparison-03",
+    "family": "comparison",
+    "input": [
+      52,
+      46
+    ],
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "comparison-03-1",
+    "world": "comparison-03",
+    "family": "comparison",
+    "input": [
+      29,
+      41
+    ],
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "comparison-04-0",
+    "world": "comparison-04",
+    "family": "comparison",
+    "input": [
+      78,
+      95
+    ],
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "comparison-04-1",
+    "world": "comparison-04",
+    "family": "comparison",
+    "input": [
+      84,
+      78
+    ],
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "comparison-05-0",
+    "world": "comparison-05",
+    "family": "comparison",
+    "input": [
+      61,
+      69
+    ],
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "comparison-05-1",
+    "world": "comparison-05",
+    "family": "comparison",
+    "input": [
+      81,
+      27
+    ],
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "comparison-06-0",
+    "world": "comparison-06",
+    "family": "comparison",
+    "input": [
+      65,
+      38
+    ],
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "comparison-06-1",
+    "world": "comparison-06",
+    "family": "comparison",
+    "input": [
+      71,
+      85
+    ],
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "comparison-07-0",
+    "world": "comparison-07",
+    "family": "comparison",
+    "input": [
+      54,
+      50
+    ],
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "comparison-07-1",
+    "world": "comparison-07",
+    "family": "comparison",
+    "input": [
+      41,
+      85
+    ],
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "comparison-08-0",
+    "world": "comparison-08",
+    "family": "comparison",
+    "input": [
+      64,
+      65
+    ],
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "comparison-08-1",
+    "world": "comparison-08",
+    "family": "comparison",
+    "input": [
+      50,
+      33
+    ],
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "comparison-09-0",
+    "world": "comparison-09",
+    "family": "comparison",
+    "input": [
+      60,
+      76
+    ],
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "comparison-09-1",
+    "world": "comparison-09",
+    "family": "comparison",
+    "input": [
+      83,
+      82
+    ],
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "comparison-10-0",
+    "world": "comparison-10",
+    "family": "comparison",
+    "input": [
+      85,
+      79
+    ],
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "comparison-10-1",
+    "world": "comparison-10",
+    "family": "comparison",
+    "input": [
+      59,
+      71
+    ],
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "comparison-11-0",
+    "world": "comparison-11",
+    "family": "comparison",
+    "input": [
+      92,
+      31
+    ],
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "comparison-11-1",
+    "world": "comparison-11",
+    "family": "comparison",
+    "input": [
+      39,
+      61
+    ],
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "comparison-12-0",
+    "world": "comparison-12",
+    "family": "comparison",
+    "input": [
+      36,
+      53
+    ],
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "comparison-12-1",
+    "world": "comparison-12",
+    "family": "comparison",
+    "input": [
+      86,
+      43
+    ],
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "comparison-13-0",
+    "world": "comparison-13",
+    "family": "comparison",
+    "input": [
+      25,
+      79
+    ],
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "comparison-13-1",
+    "world": "comparison-13",
+    "family": "comparison",
+    "input": [
+      94,
+      88
+    ],
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "comparison-14-0",
+    "world": "comparison-14",
+    "family": "comparison",
+    "input": [
+      68,
+      31
+    ],
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "comparison-14-1",
+    "world": "comparison-14",
+    "family": "comparison",
+    "input": [
+      53,
+      54
+    ],
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "comparison-15-0",
+    "world": "comparison-15",
+    "family": "comparison",
+    "input": [
+      73,
+      67
+    ],
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "comparison-15-1",
+    "world": "comparison-15",
+    "family": "comparison",
+    "input": [
+      76,
+      89
+    ],
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "parity-00-0",
+    "world": "parity-00",
+    "family": "parity",
+    "input": 81,
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "parity-00-1",
+    "world": "parity-00",
+    "family": "parity",
+    "input": 40,
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "parity-01-0",
+    "world": "parity-01",
+    "family": "parity",
+    "input": 87,
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "parity-01-1",
+    "world": "parity-01",
+    "family": "parity",
+    "input": 62,
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "parity-02-0",
+    "world": "parity-02",
+    "family": "parity",
+    "input": 60,
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "parity-02-1",
+    "world": "parity-02",
+    "family": "parity",
+    "input": 53,
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "parity-03-0",
+    "world": "parity-03",
+    "family": "parity",
+    "input": 20,
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "parity-03-1",
+    "world": "parity-03",
+    "family": "parity",
+    "input": 97,
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "parity-04-0",
+    "world": "parity-04",
+    "family": "parity",
+    "input": 29,
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "parity-04-1",
+    "world": "parity-04",
+    "family": "parity",
+    "input": 98,
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "parity-05-0",
+    "world": "parity-05",
+    "family": "parity",
+    "input": 21,
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "parity-05-1",
+    "world": "parity-05",
+    "family": "parity",
+    "input": 28,
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "parity-06-0",
+    "world": "parity-06",
+    "family": "parity",
+    "input": 84,
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "parity-06-1",
+    "world": "parity-06",
+    "family": "parity",
+    "input": 79,
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "parity-07-0",
+    "world": "parity-07",
+    "family": "parity",
+    "input": 80,
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "parity-07-1",
+    "world": "parity-07",
+    "family": "parity",
+    "input": 89,
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "parity-08-0",
+    "world": "parity-08",
+    "family": "parity",
+    "input": 75,
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "parity-08-1",
+    "world": "parity-08",
+    "family": "parity",
+    "input": 30,
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "parity-09-0",
+    "world": "parity-09",
+    "family": "parity",
+    "input": 41,
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "parity-09-1",
+    "world": "parity-09",
+    "family": "parity",
+    "input": 80,
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "parity-10-0",
+    "world": "parity-10",
+    "family": "parity",
+    "input": 34,
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "parity-10-1",
+    "world": "parity-10",
+    "family": "parity",
+    "input": 31,
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "parity-11-0",
+    "world": "parity-11",
+    "family": "parity",
+    "input": 24,
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "parity-11-1",
+    "world": "parity-11",
+    "family": "parity",
+    "input": 55,
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "parity-12-0",
+    "world": "parity-12",
+    "family": "parity",
+    "input": 51,
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "parity-12-1",
+    "world": "parity-12",
+    "family": "parity",
+    "input": 86,
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "parity-13-0",
+    "world": "parity-13",
+    "family": "parity",
+    "input": 93,
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "parity-13-1",
+    "world": "parity-13",
+    "family": "parity",
+    "input": 54,
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "parity-14-0",
+    "world": "parity-14",
+    "family": "parity",
+    "input": 74,
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "parity-14-1",
+    "world": "parity-14",
+    "family": "parity",
+    "input": 99,
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "parity-15-0",
+    "world": "parity-15",
+    "family": "parity",
+    "input": 36,
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "parity-15-1",
+    "world": "parity-15",
+    "family": "parity",
+    "input": 59,
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "boundary-00-0",
+    "world": "boundary-00",
+    "family": "boundary",
+    "input": "qrtppqsa",
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "boundary-00-1",
+    "world": "boundary-00",
+    "family": "boundary",
+    "input": "aprruru",
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "boundary-01-0",
+    "world": "boundary-01",
+    "family": "boundary",
+    "input": "tusttura",
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "boundary-01-1",
+    "world": "boundary-01",
+    "family": "boundary",
+    "input": "aquqr",
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "boundary-02-0",
+    "world": "boundary-02",
+    "family": "boundary",
+    "input": "aupuupsq",
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "boundary-02-1",
+    "world": "boundary-02",
+    "family": "boundary",
+    "input": "pssqrrqa",
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "boundary-03-0",
+    "world": "boundary-03",
+    "family": "boundary",
+    "input": "asstpqt",
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "boundary-03-1",
+    "world": "boundary-03",
+    "family": "boundary",
+    "input": "tpruqra",
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "boundary-04-0",
+    "world": "boundary-04",
+    "family": "boundary",
+    "input": "rrupssra",
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "boundary-04-1",
+    "world": "boundary-04",
+    "family": "boundary",
+    "input": "apuqt",
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "boundary-05-0",
+    "world": "boundary-05",
+    "family": "boundary",
+    "input": "suuqa",
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "boundary-05-1",
+    "world": "boundary-05",
+    "family": "boundary",
+    "input": "arpusqq",
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "boundary-06-0",
+    "world": "boundary-06",
+    "family": "boundary",
+    "input": "arpqtutr",
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "boundary-06-1",
+    "world": "boundary-06",
+    "family": "boundary",
+    "input": "qqqqqrpa",
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "boundary-07-0",
+    "world": "boundary-07",
+    "family": "boundary",
+    "input": "aqqppqtr",
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "boundary-07-1",
+    "world": "boundary-07",
+    "family": "boundary",
+    "input": "rurtsrra",
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "boundary-08-0",
+    "world": "boundary-08",
+    "family": "boundary",
+    "input": "uttsa",
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "boundary-08-1",
+    "world": "boundary-08",
+    "family": "boundary",
+    "input": "appups",
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "boundary-09-0",
+    "world": "boundary-09",
+    "family": "boundary",
+    "input": "upppa",
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "boundary-09-1",
+    "world": "boundary-09",
+    "family": "boundary",
+    "input": "atqus",
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "boundary-10-0",
+    "world": "boundary-10",
+    "family": "boundary",
+    "input": "arputst",
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "boundary-10-1",
+    "world": "boundary-10",
+    "family": "boundary",
+    "input": "upspa",
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "boundary-11-0",
+    "world": "boundary-11",
+    "family": "boundary",
+    "input": "ausssqr",
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "boundary-11-1",
+    "world": "boundary-11",
+    "family": "boundary",
+    "input": "tusqsa",
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "boundary-12-0",
+    "world": "boundary-12",
+    "family": "boundary",
+    "input": "rsppqta",
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "boundary-12-1",
+    "world": "boundary-12",
+    "family": "boundary",
+    "input": "aptsutpr",
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "boundary-13-0",
+    "world": "boundary-13",
+    "family": "boundary",
+    "input": "suutsra",
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "boundary-13-1",
+    "world": "boundary-13",
+    "family": "boundary",
+    "input": "aspsq",
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "boundary-14-0",
+    "world": "boundary-14",
+    "family": "boundary",
+    "input": "aqqrtt",
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "boundary-14-1",
+    "world": "boundary-14",
+    "family": "boundary",
+    "input": "trpsa",
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "boundary-15-0",
+    "world": "boundary-15",
+    "family": "boundary",
+    "input": "aqtrpt",
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "boundary-15-1",
+    "world": "boundary-15",
+    "family": "boundary",
+    "input": "qrqqqtqa",
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "length-00-0",
+    "world": "length-00",
+    "family": "length",
+    "input": [
+      "qqqqmpq",
+      "qppqpnqpp"
+    ],
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "length-00-1",
+    "world": "length-00",
+    "family": "length",
+    "input": [
+      "mqqnqqnpp",
+      "qqnqpm"
+    ],
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "length-01-0",
+    "world": "length-01",
+    "family": "length",
+    "input": [
+      "nqnmqq",
+      "mqqnmmnnqq"
+    ],
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "length-01-1",
+    "world": "length-01",
+    "family": "length",
+    "input": [
+      "pqpnpnmqm",
+      "ppqpm"
+    ],
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "length-02-0",
+    "world": "length-02",
+    "family": "length",
+    "input": [
+      "mnppqnqqqp",
+      "nnnmmmqnn"
+    ],
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "length-02-1",
+    "world": "length-02",
+    "family": "length",
+    "input": [
+      "mmpnpn",
+      "qqmqppmnqm"
+    ],
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "length-03-0",
+    "world": "length-03",
+    "family": "length",
+    "input": [
+      "pmqmmppn",
+      "qmppp"
+    ],
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "length-03-1",
+    "world": "length-03",
+    "family": "length",
+    "input": [
+      "qqpmmqm",
+      "qpqpqnnmp"
+    ],
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "length-04-0",
+    "world": "length-04",
+    "family": "length",
+    "input": [
+      "qmnppm",
+      "qnnmpnpn"
+    ],
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "length-04-1",
+    "world": "length-04",
+    "family": "length",
+    "input": [
+      "mmqmnppmp",
+      "nmnmqqmq"
+    ],
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "length-05-0",
+    "world": "length-05",
+    "family": "length",
+    "input": [
+      "mpqnn",
+      "qqpmmn"
+    ],
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "length-05-1",
+    "world": "length-05",
+    "family": "length",
+    "input": [
+      "pnmppnmp",
+      "pppmpn"
+    ],
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "length-06-0",
+    "world": "length-06",
+    "family": "length",
+    "input": [
+      "nqmmnqqqnm",
+      "npppmpp"
+    ],
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "length-06-1",
+    "world": "length-06",
+    "family": "length",
+    "input": [
+      "qpqmnpnmn",
+      "mnqnnmmqqp"
+    ],
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "length-07-0",
+    "world": "length-07",
+    "family": "length",
+    "input": [
+      "nnpnnpnn",
+      "ppnqqqn"
+    ],
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "length-07-1",
+    "world": "length-07",
+    "family": "length",
+    "input": [
+      "mmqqq",
+      "qqpqqp"
+    ],
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "length-08-0",
+    "world": "length-08",
+    "family": "length",
+    "input": [
+      "mqmpqq",
+      "qppmmpm"
+    ],
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "length-08-1",
+    "world": "length-08",
+    "family": "length",
+    "input": [
+      "npmnmqqnn",
+      "mmnqp"
+    ],
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "length-09-0",
+    "world": "length-09",
+    "family": "length",
+    "input": [
+      "nmmpm",
+      "pmpnmmqnmm"
+    ],
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "length-09-1",
+    "world": "length-09",
+    "family": "length",
+    "input": [
+      "qqnmnnmpmp",
+      "npnmmnnn"
+    ],
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "length-10-0",
+    "world": "length-10",
+    "family": "length",
+    "input": [
+      "nqpnpqnmmp",
+      "qmmmnmnn"
+    ],
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "length-10-1",
+    "world": "length-10",
+    "family": "length",
+    "input": [
+      "ppnpp",
+      "qpnmqp"
+    ],
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "length-11-0",
+    "world": "length-11",
+    "family": "length",
+    "input": [
+      "nmqqqmqmp",
+      "mnqppnp"
+    ],
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "length-11-1",
+    "world": "length-11",
+    "family": "length",
+    "input": [
+      "nqpqmnnm",
+      "qmmqpqmppm"
+    ],
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "length-12-0",
+    "world": "length-12",
+    "family": "length",
+    "input": [
+      "qqqpqm",
+      "pqnmppq"
+    ],
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "length-12-1",
+    "world": "length-12",
+    "family": "length",
+    "input": [
+      "pnnqnnnmm",
+      "mmppn"
+    ],
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "length-13-0",
+    "world": "length-13",
+    "family": "length",
+    "input": [
+      "mnnpp",
+      "npnnmqpnmm"
+    ],
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "length-13-1",
+    "world": "length-13",
+    "family": "length",
+    "input": [
+      "nmpqnpnmqm",
+      "qnnpmq"
+    ],
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "length-14-0",
+    "world": "length-14",
+    "family": "length",
+    "input": [
+      "pnqmpmmqp",
+      "npnqmqp"
+    ],
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "length-14-1",
+    "world": "length-14",
+    "family": "length",
+    "input": [
+      "nqqnp",
+      "nmnmpmnq"
+    ],
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "length-15-0",
+    "world": "length-15",
+    "family": "length",
+    "input": [
+      "mnnnpqnpmm",
+      "pnnpqqmq"
+    ],
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "length-15-1",
+    "world": "length-15",
+    "family": "length",
+    "input": [
+      "qmqmnppm",
+      "pqnqpppmmp"
+    ],
+    "truth": true,
+    "answer": "B"
+  }
+]
