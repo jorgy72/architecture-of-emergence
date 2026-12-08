@@ -1,0 +1,11 @@
+{
+  "job_id": "6b176cecee3e16bc21b3e472",
+  "created_at": "2026-12-08T02:35:24.833Z",
+  "terminal_status": "ERROR",
+  "terminal_observed_utc": "2026-12-08T02:40:55Z",
+  "message": "Job could not be scheduled: no l4x1 machine became available within 5 min. Try again later or select a different hardware flavor.",
+  "logs_available": false,
+  "neural_forwards": 0,
+  "conservative_whole_lifecycle_cost_reserve_USD": 0.08,
+  "billing_note": "Official billing excludes SCHEDULING; no billable phase was reported. Exact account invoice unavailable."
+}

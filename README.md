@@ -12,7 +12,7 @@ The original protocol/code/data were publicly committed before neural evaluation
 
 ## Larger-model follow-up
 
-A [separate Hugging Face follow-up](followups/hf-larger-models/README.md) is prepared for Qwen3-8B and Mistral-7B-Instruct-v0.3, with development competence and ceiling gates. It has not been launched; compute approval is pending. The completed primary pilot and paper retain their original results. This changes more than model size and is not a clean size comparison.
+A [separate Hugging Face follow-up](followups/hf-larger-models/README.md) is prepared for Qwen3-8B and Mistral-7B-Instruct-v0.3, with development competence and ceiling gates. Compute is approved within a US$0.50 total cap. The initial L4 allocation timed out before inference; a prospective infrastructure amendment permits one A10G allocation with shorter limits. The completed primary pilot and paper retain their original results. This changes more than model size and is not a clean size comparison.
 
 ## Questions
 

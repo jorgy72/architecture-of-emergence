@@ -19,3 +19,5 @@ Results, failures, resource gates, and any post-freeze technical amendments are 
 - Primary study completed with no registered effect in either model. Published the null before registering a separate copying/retrieval diagnostic. The latter verifies easier output/retrieval behavior and does not rescue the primary hypothesis. Added near-chance/label-bias, missing competence-gate, and fp16-tie limitations. All four neural lifecycles completed without resource stops.
 
 - Prepared a separate, explicitly post-result Hugging Face larger-model protocol, native-chat scoring, development competence/headroom gates, pinned inputs, and bounded cloud submission. No larger-model forwards or GPU job yet; compute approval pending. Original primary/diagnostic protocols and results preserved.
+
+- Larger-model compute approved. First L4 attempt failed in its hardware queue without model loading/forwards; explicit prospective infrastructure amendment changes hardware to A10G-large with shorter limits under the same cumulative cap. Scientific freeze unchanged.
