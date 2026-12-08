@@ -1,0 +1,43 @@
+{
+  "checked_utc": "2026-12-08T02:23:49.831272+00:00",
+  "scope": "Bounded official deployment/model records; not a literature review or performance replication.",
+  "sources": [
+    {
+      "id": "jobs_pricing",
+      "url": "https://huggingface.co/docs/hub/jobs-pricing",
+      "inspection": "pricing/configuration/tool API and selected model usage instructions"
+    },
+    {
+      "id": "jobs_configuration",
+      "url": "https://huggingface.co/docs/hub/jobs-configuration",
+      "inspection": "pricing/configuration/tool API and selected model usage instructions"
+    },
+    {
+      "id": "jobs_sdk",
+      "url": "https://huggingface.co/docs/huggingface_hub/guides/jobs",
+      "inspection": "pricing/configuration/tool API and selected model usage instructions"
+    },
+    {
+      "id": "qwen_card",
+      "url": "https://huggingface.co/Qwen/Qwen3-8B/raw/b968826d9c46dd6066d109eabc6255188de91218/README.md",
+      "inspection": "pricing/configuration/tool API and selected model usage instructions"
+    },
+    {
+      "id": "mistral_card",
+      "url": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3/raw/c170c708c41dac9275d15a8fff4eca08d52bab71/README.md",
+      "inspection": "pricing/configuration/tool API and selected model usage instructions"
+    }
+  ],
+  "live_hardware_rate": {
+    "flavor": "l4x1",
+    "USD_per_hour": 0.8,
+    "GPU_GB": 24,
+    "CPU_RAM_GB": 30
+  },
+  "tool_help_checked": [
+    "uv",
+    "logs"
+  ],
+  "model_revisions_checked_against_hub_API": true,
+  "weights_downloaded_locally": false
+}

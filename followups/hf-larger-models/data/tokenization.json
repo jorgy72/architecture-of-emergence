@@ -1,0 +1,41 @@
+{
+  "qwen8": {
+    "rows": 896,
+    "development": 128,
+    "main": 768,
+    "max_input_tokens": 250,
+    "pad_token_id": 198,
+    "tokenizer_class": "Qwen2TokenizerFast",
+    "transformers_preparation": "4.57.3",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "tokenizer_files": {
+      "config.json": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30",
+      "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+      "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+      "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    "fix_mistral_regex": false,
+    "neural_forwards": 0
+  },
+  "mistral7": {
+    "rows": 896,
+    "development": 128,
+    "main": 768,
+    "max_input_tokens": 255,
+    "pad_token_id": 29473,
+    "tokenizer_class": "LlamaTokenizerFast",
+    "transformers_preparation": "4.57.3",
+    "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+    "tokenizer_files": {
+      "config.json": "affafc6478ec0fd07a32f0ca57aa2fc57743f4d17d6730f86a96ac24d1507f99",
+      "special_tokens_map.json": "6fa06efa2785e450051989a6f8fb4416b10149ded485ddd3f127a40734f5cfd0",
+      "tokenizer.json": "e553af6fff7d7ad76e830608b218c5c0b0822998d5a1a96099a74cd3c1cb1a49",
+      "tokenizer.model": "37f00374dea48658ee8f5d0f21895b9bc55cb0103939607c8185bfd1c6ca1f89",
+      "tokenizer.model.v3": "37f00374dea48658ee8f5d0f21895b9bc55cb0103939607c8185bfd1c6ca1f89",
+      "tokenizer_config.json": "0533dec9cfe319163801b6618d0f3ec9cfa126b6288e3df5deca6e32acb09cd2"
+    },
+    "fix_mistral_regex": false,
+    "neural_forwards": 0
+  }
+}

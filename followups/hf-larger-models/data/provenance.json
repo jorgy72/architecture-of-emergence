@@ -1,0 +1,11 @@
+{
+  "development_seed": 2026120803,
+  "development_worlds": 32,
+  "development_probes": 64,
+  "main_reuses_original_benchmark": true,
+  "main_copy_sha256": {
+    "worlds": "412bb370ccddceb3218ff5486a5afbe1c7480c5266d55d1e32cb1cab3c534e2a",
+    "probes": "f96f2d3946176adc2850501ccc8ec133d8eeb9da27bf023008463ed2a1ee014f"
+  },
+  "neural_forwards": 0
+}

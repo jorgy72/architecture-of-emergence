@@ -10,6 +10,10 @@ By Michael Jorgensen (@jorgy72), with ChatGPT / Codex (OpenAI). This project dev
 
 The original protocol/code/data were publicly committed before neural evaluation: [registration 6b1e501](https://github.com/jorgy72/architecture-of-emergence/commit/6b1e501286f41e77741c294701e1ad8dc8bf04d7). This is a small preregistered synthetic pilot, not an established theory of emergence or a demonstration of general intelligence improvement.
 
+## Larger-model follow-up
+
+A [separate Hugging Face follow-up](followups/hf-larger-models/README.md) is prepared for Qwen3-8B and Mistral-7B-Instruct-v0.3, with development competence and ceiling gates. It has not been launched; compute approval is pending. The completed primary pilot and paper retain their original results. This changes more than model size and is not a clean size comparison.
+
 ## Questions
 
 1. Do explicit definitions help when examples already identify the task's rule?

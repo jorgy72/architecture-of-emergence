@@ -1,0 +1,2434 @@
+[
+  {
+    "id": "comparison-00",
+    "family": "comparison",
+    "slot": 0,
+    "direction": 0,
+    "yes": "A",
+    "no": "B",
+    "template": 0,
+    "term": "dax",
+    "examples": [
+      {
+        "input": [
+          6,
+          9
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          6,
+          2
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          8,
+          4
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          5,
+          9
+        ],
+        "truth": false,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "comparison-01",
+    "family": "comparison",
+    "slot": 1,
+    "direction": 0,
+    "yes": "B",
+    "no": "A",
+    "template": 0,
+    "term": "dax",
+    "examples": [
+      {
+        "input": [
+          4,
+          9
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          3,
+          8
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          6,
+          2
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          8,
+          2
+        ],
+        "truth": true,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "comparison-02",
+    "family": "comparison",
+    "slot": 2,
+    "direction": 1,
+    "yes": "A",
+    "no": "B",
+    "template": 0,
+    "term": "wug",
+    "examples": [
+      {
+        "input": [
+          6,
+          4
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          3,
+          4
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          2,
+          3
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          7,
+          1
+        ],
+        "truth": false,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "comparison-03",
+    "family": "comparison",
+    "slot": 3,
+    "direction": 1,
+    "yes": "B",
+    "no": "A",
+    "template": 0,
+    "term": "wug",
+    "examples": [
+      {
+        "input": [
+          5,
+          8
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          7,
+          3
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          5,
+          1
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          1,
+          6
+        ],
+        "truth": true,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "comparison-04",
+    "family": "comparison",
+    "slot": 4,
+    "direction": 0,
+    "yes": "A",
+    "no": "B",
+    "template": 1,
+    "term": "fep",
+    "examples": [
+      {
+        "input": [
+          7,
+          4
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          8,
+          3
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          6,
+          9
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          3,
+          7
+        ],
+        "truth": false,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "comparison-05",
+    "family": "comparison",
+    "slot": 5,
+    "direction": 0,
+    "yes": "B",
+    "no": "A",
+    "template": 1,
+    "term": "fep",
+    "examples": [
+      {
+        "input": [
+          3,
+          1
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          3,
+          9
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          4,
+          2
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          1,
+          2
+        ],
+        "truth": false,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "comparison-06",
+    "family": "comparison",
+    "slot": 6,
+    "direction": 1,
+    "yes": "A",
+    "no": "B",
+    "template": 1,
+    "term": "toma",
+    "examples": [
+      {
+        "input": [
+          5,
+          2
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          6,
+          2
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          3,
+          7
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          2,
+          3
+        ],
+        "truth": true,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "comparison-07",
+    "family": "comparison",
+    "slot": 7,
+    "direction": 1,
+    "yes": "B",
+    "no": "A",
+    "template": 1,
+    "term": "toma",
+    "examples": [
+      {
+        "input": [
+          4,
+          6
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          3,
+          2
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          5,
+          1
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          8,
+          9
+        ],
+        "truth": true,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "comparison-08",
+    "family": "comparison",
+    "slot": 8,
+    "direction": 0,
+    "yes": "A",
+    "no": "B",
+    "template": 0,
+    "term": "zorp",
+    "examples": [
+      {
+        "input": [
+          2,
+          3
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          9,
+          5
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          2,
+          1
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          1,
+          4
+        ],
+        "truth": false,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "comparison-09",
+    "family": "comparison",
+    "slot": 9,
+    "direction": 0,
+    "yes": "B",
+    "no": "A",
+    "template": 0,
+    "term": "zorp",
+    "examples": [
+      {
+        "input": [
+          3,
+          1
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          6,
+          5
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          6,
+          7
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          3,
+          4
+        ],
+        "truth": false,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "comparison-10",
+    "family": "comparison",
+    "slot": 10,
+    "direction": 1,
+    "yes": "A",
+    "no": "B",
+    "template": 0,
+    "term": "kiv",
+    "examples": [
+      {
+        "input": [
+          8,
+          3
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          4,
+          6
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          5,
+          3
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          1,
+          9
+        ],
+        "truth": true,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "comparison-11",
+    "family": "comparison",
+    "slot": 11,
+    "direction": 1,
+    "yes": "B",
+    "no": "A",
+    "template": 0,
+    "term": "kiv",
+    "examples": [
+      {
+        "input": [
+          7,
+          8
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          4,
+          3
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          3,
+          5
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          3,
+          2
+        ],
+        "truth": false,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "comparison-12",
+    "family": "comparison",
+    "slot": 12,
+    "direction": 0,
+    "yes": "A",
+    "no": "B",
+    "template": 1,
+    "term": "nust",
+    "examples": [
+      {
+        "input": [
+          3,
+          9
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          6,
+          4
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          7,
+          6
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          1,
+          7
+        ],
+        "truth": false,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "comparison-13",
+    "family": "comparison",
+    "slot": 13,
+    "direction": 0,
+    "yes": "B",
+    "no": "A",
+    "template": 1,
+    "term": "nust",
+    "examples": [
+      {
+        "input": [
+          2,
+          6
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          9,
+          3
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          1,
+          9
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          9,
+          7
+        ],
+        "truth": true,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "comparison-14",
+    "family": "comparison",
+    "slot": 14,
+    "direction": 1,
+    "yes": "A",
+    "no": "B",
+    "template": 1,
+    "term": "blicket",
+    "examples": [
+      {
+        "input": [
+          9,
+          5
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          6,
+          1
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          3,
+          5
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          6,
+          7
+        ],
+        "truth": true,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "comparison-15",
+    "family": "comparison",
+    "slot": 15,
+    "direction": 1,
+    "yes": "B",
+    "no": "A",
+    "template": 1,
+    "term": "blicket",
+    "examples": [
+      {
+        "input": [
+          2,
+          3
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          1,
+          8
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          4,
+          1
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          9,
+          1
+        ],
+        "truth": false,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "parity-00",
+    "family": "parity",
+    "slot": 0,
+    "direction": 0,
+    "yes": "A",
+    "no": "B",
+    "template": 0,
+    "term": "dax",
+    "examples": [
+      {
+        "input": 9,
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": 2,
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": 1,
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": 4,
+        "truth": true,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "parity-01",
+    "family": "parity",
+    "slot": 1,
+    "direction": 0,
+    "yes": "B",
+    "no": "A",
+    "template": 0,
+    "term": "dax",
+    "examples": [
+      {
+        "input": 9,
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": 4,
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": 8,
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": 5,
+        "truth": false,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "parity-02",
+    "family": "parity",
+    "slot": 2,
+    "direction": 1,
+    "yes": "A",
+    "no": "B",
+    "template": 0,
+    "term": "wug",
+    "examples": [
+      {
+        "input": 1,
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": 8,
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": 5,
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": 2,
+        "truth": false,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "parity-03",
+    "family": "parity",
+    "slot": 3,
+    "direction": 1,
+    "yes": "B",
+    "no": "A",
+    "template": 0,
+    "term": "wug",
+    "examples": [
+      {
+        "input": 8,
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": 9,
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": 3,
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": 2,
+        "truth": false,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "parity-04",
+    "family": "parity",
+    "slot": 4,
+    "direction": 0,
+    "yes": "A",
+    "no": "B",
+    "template": 1,
+    "term": "fep",
+    "examples": [
+      {
+        "input": 2,
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": 8,
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": 5,
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": 9,
+        "truth": false,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "parity-05",
+    "family": "parity",
+    "slot": 5,
+    "direction": 0,
+    "yes": "B",
+    "no": "A",
+    "template": 1,
+    "term": "fep",
+    "examples": [
+      {
+        "input": 2,
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": 6,
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": 3,
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": 9,
+        "truth": false,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "parity-06",
+    "family": "parity",
+    "slot": 6,
+    "direction": 1,
+    "yes": "A",
+    "no": "B",
+    "template": 1,
+    "term": "toma",
+    "examples": [
+      {
+        "input": 3,
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": 8,
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": 6,
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": 1,
+        "truth": true,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "parity-07",
+    "family": "parity",
+    "slot": 7,
+    "direction": 1,
+    "yes": "B",
+    "no": "A",
+    "template": 1,
+    "term": "toma",
+    "examples": [
+      {
+        "input": 8,
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": 2,
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": 9,
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": 7,
+        "truth": true,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "parity-08",
+    "family": "parity",
+    "slot": 8,
+    "direction": 0,
+    "yes": "A",
+    "no": "B",
+    "template": 0,
+    "term": "zorp",
+    "examples": [
+      {
+        "input": 1,
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": 9,
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": 2,
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": 6,
+        "truth": true,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "parity-09",
+    "family": "parity",
+    "slot": 9,
+    "direction": 0,
+    "yes": "B",
+    "no": "A",
+    "template": 0,
+    "term": "zorp",
+    "examples": [
+      {
+        "input": 2,
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": 4,
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": 9,
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": 1,
+        "truth": false,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "parity-10",
+    "family": "parity",
+    "slot": 10,
+    "direction": 1,
+    "yes": "A",
+    "no": "B",
+    "template": 0,
+    "term": "kiv",
+    "examples": [
+      {
+        "input": 1,
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": 2,
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": 8,
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": 7,
+        "truth": true,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "parity-11",
+    "family": "parity",
+    "slot": 11,
+    "direction": 1,
+    "yes": "B",
+    "no": "A",
+    "template": 0,
+    "term": "kiv",
+    "examples": [
+      {
+        "input": 6,
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": 3,
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": 2,
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": 9,
+        "truth": true,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "parity-12",
+    "family": "parity",
+    "slot": 12,
+    "direction": 0,
+    "yes": "A",
+    "no": "B",
+    "template": 1,
+    "term": "nust",
+    "examples": [
+      {
+        "input": 5,
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": 3,
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": 2,
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": 8,
+        "truth": true,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "parity-13",
+    "family": "parity",
+    "slot": 13,
+    "direction": 0,
+    "yes": "B",
+    "no": "A",
+    "template": 1,
+    "term": "nust",
+    "examples": [
+      {
+        "input": 5,
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": 6,
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": 7,
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": 4,
+        "truth": true,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "parity-14",
+    "family": "parity",
+    "slot": 14,
+    "direction": 1,
+    "yes": "A",
+    "no": "B",
+    "template": 1,
+    "term": "blicket",
+    "examples": [
+      {
+        "input": 8,
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": 3,
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": 6,
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": 1,
+        "truth": true,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "parity-15",
+    "family": "parity",
+    "slot": 15,
+    "direction": 1,
+    "yes": "B",
+    "no": "A",
+    "template": 1,
+    "term": "blicket",
+    "examples": [
+      {
+        "input": 1,
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": 2,
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": 3,
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": 8,
+        "truth": false,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "boundary-00",
+    "family": "boundary",
+    "slot": 0,
+    "direction": 0,
+    "yes": "A",
+    "no": "B",
+    "template": 0,
+    "term": "dax",
+    "examples": [
+      {
+        "input": "af",
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": "efda",
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": "abfg",
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": "dcda",
+        "truth": false,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "boundary-01",
+    "family": "boundary",
+    "slot": 1,
+    "direction": 0,
+    "yes": "B",
+    "no": "A",
+    "template": 0,
+    "term": "dax",
+    "examples": [
+      {
+        "input": "ad",
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": "abfg",
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": "bfea",
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": "fa",
+        "truth": false,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "boundary-02",
+    "family": "boundary",
+    "slot": 2,
+    "direction": 1,
+    "yes": "A",
+    "no": "B",
+    "template": 0,
+    "term": "wug",
+    "examples": [
+      {
+        "input": "afb",
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": "dbea",
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": "acbg",
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": "ddda",
+        "truth": true,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "boundary-03",
+    "family": "boundary",
+    "slot": 3,
+    "direction": 1,
+    "yes": "B",
+    "no": "A",
+    "template": 0,
+    "term": "wug",
+    "examples": [
+      {
+        "input": "gea",
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": "accb",
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": "ab",
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": "fa",
+        "truth": true,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "boundary-04",
+    "family": "boundary",
+    "slot": 4,
+    "direction": 0,
+    "yes": "A",
+    "no": "B",
+    "template": 1,
+    "term": "fep",
+    "examples": [
+      {
+        "input": "eca",
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": "afe",
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": "abd",
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": "gda",
+        "truth": false,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "boundary-05",
+    "family": "boundary",
+    "slot": 5,
+    "direction": 0,
+    "yes": "B",
+    "no": "A",
+    "template": 1,
+    "term": "fep",
+    "examples": [
+      {
+        "input": "ga",
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": "ab",
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": "ad",
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": "bfba",
+        "truth": false,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "boundary-06",
+    "family": "boundary",
+    "slot": 6,
+    "direction": 1,
+    "yes": "A",
+    "no": "B",
+    "template": 1,
+    "term": "toma",
+    "examples": [
+      {
+        "input": "ga",
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": "ab",
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": "ag",
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": "fea",
+        "truth": true,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "boundary-07",
+    "family": "boundary",
+    "slot": 7,
+    "direction": 1,
+    "yes": "B",
+    "no": "A",
+    "template": 1,
+    "term": "toma",
+    "examples": [
+      {
+        "input": "ba",
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": "ae",
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": "dca",
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": "abcb",
+        "truth": false,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "boundary-08",
+    "family": "boundary",
+    "slot": 8,
+    "direction": 0,
+    "yes": "A",
+    "no": "B",
+    "template": 0,
+    "term": "zorp",
+    "examples": [
+      {
+        "input": "aeec",
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": "gda",
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": "ea",
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": "ab",
+        "truth": true,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "boundary-09",
+    "family": "boundary",
+    "slot": 9,
+    "direction": 0,
+    "yes": "B",
+    "no": "A",
+    "template": 0,
+    "term": "zorp",
+    "examples": [
+      {
+        "input": "afeg",
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": "fefa",
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": "ace",
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": "bcda",
+        "truth": false,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "boundary-10",
+    "family": "boundary",
+    "slot": 10,
+    "direction": 1,
+    "yes": "A",
+    "no": "B",
+    "template": 0,
+    "term": "kiv",
+    "examples": [
+      {
+        "input": "aff",
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": "eca",
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": "aege",
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": "fgea",
+        "truth": true,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "boundary-11",
+    "family": "boundary",
+    "slot": 11,
+    "direction": 1,
+    "yes": "B",
+    "no": "A",
+    "template": 0,
+    "term": "kiv",
+    "examples": [
+      {
+        "input": "abc",
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": "fda",
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": "bega",
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": "afcf",
+        "truth": false,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "boundary-12",
+    "family": "boundary",
+    "slot": 12,
+    "direction": 0,
+    "yes": "A",
+    "no": "B",
+    "template": 1,
+    "term": "nust",
+    "examples": [
+      {
+        "input": "dfda",
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": "fa",
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": "acb",
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": "abbf",
+        "truth": true,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "boundary-13",
+    "family": "boundary",
+    "slot": 13,
+    "direction": 0,
+    "yes": "B",
+    "no": "A",
+    "template": 1,
+    "term": "nust",
+    "examples": [
+      {
+        "input": "ea",
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": "aee",
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": "ageg",
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": "cgba",
+        "truth": false,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "boundary-14",
+    "family": "boundary",
+    "slot": 14,
+    "direction": 1,
+    "yes": "A",
+    "no": "B",
+    "template": 1,
+    "term": "blicket",
+    "examples": [
+      {
+        "input": "aed",
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": "bba",
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": "dbea",
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": "age",
+        "truth": false,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "boundary-15",
+    "family": "boundary",
+    "slot": 15,
+    "direction": 1,
+    "yes": "B",
+    "no": "A",
+    "template": 1,
+    "term": "blicket",
+    "examples": [
+      {
+        "input": "gfda",
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": "beca",
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": "add",
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": "ad",
+        "truth": false,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "length-00",
+    "family": "length",
+    "slot": 0,
+    "direction": 0,
+    "yes": "A",
+    "no": "B",
+    "template": 0,
+    "term": "dax",
+    "examples": [
+      {
+        "input": [
+          "bdb",
+          "b"
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "cf",
+          "cbfc"
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "ccff",
+          "cfd"
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "fb",
+          "bffc"
+        ],
+        "truth": false,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "length-01",
+    "family": "length",
+    "slot": 1,
+    "direction": 0,
+    "yes": "B",
+    "no": "A",
+    "template": 0,
+    "term": "dax",
+    "examples": [
+      {
+        "input": [
+          "bf",
+          "b"
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "bdd",
+          "dddc"
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "dbf",
+          "d"
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "f",
+          "bcdf"
+        ],
+        "truth": false,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "length-02",
+    "family": "length",
+    "slot": 2,
+    "direction": 1,
+    "yes": "A",
+    "no": "B",
+    "template": 0,
+    "term": "wug",
+    "examples": [
+      {
+        "input": [
+          "b",
+          "fd"
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "cddb",
+          "ccf"
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "f",
+          "bbdf"
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "bfc",
+          "bf"
+        ],
+        "truth": false,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "length-03",
+    "family": "length",
+    "slot": 3,
+    "direction": 1,
+    "yes": "B",
+    "no": "A",
+    "template": 0,
+    "term": "wug",
+    "examples": [
+      {
+        "input": [
+          "bb",
+          "bfc"
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "dfbd",
+          "d"
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "ff",
+          "b"
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "c",
+          "bfdb"
+        ],
+        "truth": true,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "length-04",
+    "family": "length",
+    "slot": 4,
+    "direction": 0,
+    "yes": "A",
+    "no": "B",
+    "template": 1,
+    "term": "fep",
+    "examples": [
+      {
+        "input": [
+          "bdbb",
+          "ccf"
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "ccc",
+          "fc"
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "dd",
+          "fdd"
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "fbd",
+          "dfbd"
+        ],
+        "truth": false,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "length-05",
+    "family": "length",
+    "slot": 5,
+    "direction": 0,
+    "yes": "B",
+    "no": "A",
+    "template": 1,
+    "term": "fep",
+    "examples": [
+      {
+        "input": [
+          "cd",
+          "bddc"
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "dd",
+          "f"
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "b",
+          "cbff"
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "ff",
+          "b"
+        ],
+        "truth": true,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "length-06",
+    "family": "length",
+    "slot": 6,
+    "direction": 1,
+    "yes": "A",
+    "no": "B",
+    "template": 1,
+    "term": "toma",
+    "examples": [
+      {
+        "input": [
+          "fdd",
+          "dd"
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "cd",
+          "cdbd"
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "c",
+          "bcf"
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "dff",
+          "cf"
+        ],
+        "truth": false,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "length-07",
+    "family": "length",
+    "slot": 7,
+    "direction": 1,
+    "yes": "B",
+    "no": "A",
+    "template": 1,
+    "term": "toma",
+    "examples": [
+      {
+        "input": [
+          "ffbd",
+          "cc"
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "cccc",
+          "dc"
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "ddc",
+          "dbbb"
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "cfb",
+          "fcbf"
+        ],
+        "truth": true,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "length-08",
+    "family": "length",
+    "slot": 8,
+    "direction": 0,
+    "yes": "A",
+    "no": "B",
+    "template": 0,
+    "term": "zorp",
+    "examples": [
+      {
+        "input": [
+          "bb",
+          "ddbc"
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "bbd",
+          "cd"
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "fdc",
+          "cf"
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "f",
+          "bc"
+        ],
+        "truth": false,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "length-09",
+    "family": "length",
+    "slot": 9,
+    "direction": 0,
+    "yes": "B",
+    "no": "A",
+    "template": 0,
+    "term": "zorp",
+    "examples": [
+      {
+        "input": [
+          "cfcc",
+          "df"
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "df",
+          "dbf"
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "ddb",
+          "b"
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "df",
+          "dcf"
+        ],
+        "truth": false,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "length-10",
+    "family": "length",
+    "slot": 10,
+    "direction": 1,
+    "yes": "A",
+    "no": "B",
+    "template": 0,
+    "term": "kiv",
+    "examples": [
+      {
+        "input": [
+          "cffb",
+          "bb"
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "c",
+          "cd"
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "fd",
+          "dbbb"
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "bbbb",
+          "cd"
+        ],
+        "truth": false,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "length-11",
+    "family": "length",
+    "slot": 11,
+    "direction": 1,
+    "yes": "B",
+    "no": "A",
+    "template": 0,
+    "term": "kiv",
+    "examples": [
+      {
+        "input": [
+          "d",
+          "dbd"
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "f",
+          "dc"
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "fdb",
+          "d"
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "bbc",
+          "d"
+        ],
+        "truth": false,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "length-12",
+    "family": "length",
+    "slot": 12,
+    "direction": 0,
+    "yes": "A",
+    "no": "B",
+    "template": 1,
+    "term": "nust",
+    "examples": [
+      {
+        "input": [
+          "d",
+          "bbd"
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "fcbf",
+          "d"
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "cd",
+          "d"
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "fcf",
+          "fcbf"
+        ],
+        "truth": false,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "length-13",
+    "family": "length",
+    "slot": 13,
+    "direction": 0,
+    "yes": "B",
+    "no": "A",
+    "template": 1,
+    "term": "nust",
+    "examples": [
+      {
+        "input": [
+          "c",
+          "bbdb"
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "bb",
+          "cdc"
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "dc",
+          "b"
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "ffc",
+          "b"
+        ],
+        "truth": true,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "length-14",
+    "family": "length",
+    "slot": 14,
+    "direction": 1,
+    "yes": "A",
+    "no": "B",
+    "template": 1,
+    "term": "blicket",
+    "examples": [
+      {
+        "input": [
+          "ff",
+          "ddcd"
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "fdcf",
+          "bf"
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "bf",
+          "f"
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "dc",
+          "bcb"
+        ],
+        "truth": true,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "length-15",
+    "family": "length",
+    "slot": 15,
+    "direction": 1,
+    "yes": "B",
+    "no": "A",
+    "template": 1,
+    "term": "blicket",
+    "examples": [
+      {
+        "input": [
+          "ffd",
+          "bc"
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "cfb",
+          "cdcd"
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "dcfd",
+          "cfb"
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "cf",
+          "dfcc"
+        ],
+        "truth": true,
+        "answer": "B"
+      }
+    ]
+  }
+]

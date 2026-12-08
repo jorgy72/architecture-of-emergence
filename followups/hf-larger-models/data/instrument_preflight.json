@@ -1,0 +1,11 @@
+{
+  "all_pass": true,
+  "exhaustive_sign_flip_vectors": 625,
+  "holm_known_case": true,
+  "artifact_roundtrip": true,
+  "corrupt_hash_rejected": true,
+  "incomplete_transfer_rejected": true,
+  "path_escape_rejected": true,
+  "python_syntax": true,
+  "neural_forwards": 0
+}

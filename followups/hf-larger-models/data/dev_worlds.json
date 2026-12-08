@@ -1,0 +1,1186 @@
+[
+  {
+    "id": "dev-comparison-00",
+    "family": "comparison",
+    "direction": 0,
+    "yes": "A",
+    "no": "B",
+    "template": 0,
+    "term": "calib0",
+    "examples": [
+      {
+        "input": [
+          214,
+          205
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          200,
+          213
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          206,
+          202
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          203,
+          209
+        ],
+        "truth": false,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "dev-comparison-01",
+    "family": "comparison",
+    "direction": 0,
+    "yes": "B",
+    "no": "A",
+    "template": 0,
+    "term": "calib1",
+    "examples": [
+      {
+        "input": [
+          201,
+          212
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          210,
+          208
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          213,
+          210
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          201,
+          213
+        ],
+        "truth": false,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "dev-comparison-02",
+    "family": "comparison",
+    "direction": 1,
+    "yes": "A",
+    "no": "B",
+    "template": 0,
+    "term": "calib2",
+    "examples": [
+      {
+        "input": [
+          215,
+          208
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          201,
+          210
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          208,
+          204
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          209,
+          215
+        ],
+        "truth": true,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "dev-comparison-03",
+    "family": "comparison",
+    "direction": 1,
+    "yes": "B",
+    "no": "A",
+    "template": 0,
+    "term": "calib3",
+    "examples": [
+      {
+        "input": [
+          215,
+          219
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          214,
+          207
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          212,
+          213
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          218,
+          202
+        ],
+        "truth": false,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "dev-comparison-04",
+    "family": "comparison",
+    "direction": 0,
+    "yes": "A",
+    "no": "B",
+    "template": 1,
+    "term": "calib4",
+    "examples": [
+      {
+        "input": [
+          202,
+          200
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          212,
+          218
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          216,
+          217
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          214,
+          208
+        ],
+        "truth": true,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "dev-comparison-05",
+    "family": "comparison",
+    "direction": 0,
+    "yes": "B",
+    "no": "A",
+    "template": 1,
+    "term": "calib5",
+    "examples": [
+      {
+        "input": [
+          216,
+          209
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          205,
+          208
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          201,
+          211
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          218,
+          211
+        ],
+        "truth": true,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "dev-comparison-06",
+    "family": "comparison",
+    "direction": 1,
+    "yes": "A",
+    "no": "B",
+    "template": 1,
+    "term": "calib6",
+    "examples": [
+      {
+        "input": [
+          215,
+          207
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          208,
+          206
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          202,
+          213
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          217,
+          218
+        ],
+        "truth": true,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "dev-comparison-07",
+    "family": "comparison",
+    "direction": 1,
+    "yes": "B",
+    "no": "A",
+    "template": 1,
+    "term": "calib7",
+    "examples": [
+      {
+        "input": [
+          217,
+          219
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          207,
+          204
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          216,
+          202
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          200,
+          216
+        ],
+        "truth": true,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "dev-parity-00",
+    "family": "parity",
+    "direction": 0,
+    "yes": "A",
+    "no": "B",
+    "template": 0,
+    "term": "calib0",
+    "examples": [
+      {
+        "input": 204,
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": 202,
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": 205,
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": 219,
+        "truth": false,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "dev-parity-01",
+    "family": "parity",
+    "direction": 0,
+    "yes": "B",
+    "no": "A",
+    "template": 0,
+    "term": "calib1",
+    "examples": [
+      {
+        "input": 205,
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": 200,
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": 203,
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": 204,
+        "truth": true,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "dev-parity-02",
+    "family": "parity",
+    "direction": 1,
+    "yes": "A",
+    "no": "B",
+    "template": 0,
+    "term": "calib2",
+    "examples": [
+      {
+        "input": 209,
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": 205,
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": 204,
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": 214,
+        "truth": false,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "dev-parity-03",
+    "family": "parity",
+    "direction": 1,
+    "yes": "B",
+    "no": "A",
+    "template": 0,
+    "term": "calib3",
+    "examples": [
+      {
+        "input": 218,
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": 217,
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": 205,
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": 204,
+        "truth": false,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "dev-parity-04",
+    "family": "parity",
+    "direction": 0,
+    "yes": "A",
+    "no": "B",
+    "template": 1,
+    "term": "calib4",
+    "examples": [
+      {
+        "input": 205,
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": 216,
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": 210,
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": 201,
+        "truth": false,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "dev-parity-05",
+    "family": "parity",
+    "direction": 0,
+    "yes": "B",
+    "no": "A",
+    "template": 1,
+    "term": "calib5",
+    "examples": [
+      {
+        "input": 212,
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": 207,
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": 206,
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": 213,
+        "truth": false,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "dev-parity-06",
+    "family": "parity",
+    "direction": 1,
+    "yes": "A",
+    "no": "B",
+    "template": 1,
+    "term": "calib6",
+    "examples": [
+      {
+        "input": 205,
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": 218,
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": 212,
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": 213,
+        "truth": true,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "dev-parity-07",
+    "family": "parity",
+    "direction": 1,
+    "yes": "B",
+    "no": "A",
+    "template": 1,
+    "term": "calib7",
+    "examples": [
+      {
+        "input": 218,
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": 219,
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": 211,
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": 206,
+        "truth": false,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "dev-boundary-00",
+    "family": "boundary",
+    "direction": 0,
+    "yes": "A",
+    "no": "B",
+    "template": 0,
+    "term": "calib0",
+    "examples": [
+      {
+        "input": "jlja",
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": "ajhj",
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": "akkl",
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": "jkja",
+        "truth": false,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "dev-boundary-01",
+    "family": "boundary",
+    "direction": 0,
+    "yes": "B",
+    "no": "A",
+    "template": 0,
+    "term": "calib1",
+    "examples": [
+      {
+        "input": "alhl",
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": "ahjj",
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": "jhja",
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": "lhka",
+        "truth": false,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "dev-boundary-02",
+    "family": "boundary",
+    "direction": 1,
+    "yes": "A",
+    "no": "B",
+    "template": 0,
+    "term": "calib2",
+    "examples": [
+      {
+        "input": "ajjk",
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": "kjja",
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": "akjh",
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": "jhka",
+        "truth": true,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "dev-boundary-03",
+    "family": "boundary",
+    "direction": 1,
+    "yes": "B",
+    "no": "A",
+    "template": 0,
+    "term": "calib3",
+    "examples": [
+      {
+        "input": "alhk",
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": "lhja",
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": "akll",
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": "kjka",
+        "truth": true,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "dev-boundary-04",
+    "family": "boundary",
+    "direction": 0,
+    "yes": "A",
+    "no": "B",
+    "template": 1,
+    "term": "calib4",
+    "examples": [
+      {
+        "input": "alhl",
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": "alhj",
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": "llha",
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": "jlla",
+        "truth": false,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "dev-boundary-05",
+    "family": "boundary",
+    "direction": 0,
+    "yes": "B",
+    "no": "A",
+    "template": 1,
+    "term": "calib5",
+    "examples": [
+      {
+        "input": "kkja",
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": "ajjl",
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": "alhj",
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": "ljha",
+        "truth": false,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "dev-boundary-06",
+    "family": "boundary",
+    "direction": 1,
+    "yes": "A",
+    "no": "B",
+    "template": 1,
+    "term": "calib6",
+    "examples": [
+      {
+        "input": "ahhl",
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": "llja",
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": "ajkl",
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": "kjha",
+        "truth": true,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "dev-boundary-07",
+    "family": "boundary",
+    "direction": 1,
+    "yes": "B",
+    "no": "A",
+    "template": 1,
+    "term": "calib7",
+    "examples": [
+      {
+        "input": "kkka",
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": "hjka",
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": "allk",
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": "alkl",
+        "truth": false,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "dev-length-00",
+    "family": "length",
+    "direction": 0,
+    "yes": "A",
+    "no": "B",
+    "template": 0,
+    "term": "calib0",
+    "examples": [
+      {
+        "input": [
+          "kh",
+          "jjlj"
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "lhlk",
+          "klh"
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "jj",
+          "j"
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "h",
+          "khlk"
+        ],
+        "truth": false,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "dev-length-01",
+    "family": "length",
+    "direction": 0,
+    "yes": "B",
+    "no": "A",
+    "template": 0,
+    "term": "calib1",
+    "examples": [
+      {
+        "input": [
+          "k",
+          "lj"
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "h",
+          "kkk"
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "lhk",
+          "kh"
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "kh",
+          "l"
+        ],
+        "truth": true,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "dev-length-02",
+    "family": "length",
+    "direction": 1,
+    "yes": "A",
+    "no": "B",
+    "template": 0,
+    "term": "calib2",
+    "examples": [
+      {
+        "input": [
+          "hhjl",
+          "kkj"
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "klj",
+          "l"
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "l",
+          "lllh"
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "k",
+          "jkl"
+        ],
+        "truth": true,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "dev-length-03",
+    "family": "length",
+    "direction": 1,
+    "yes": "B",
+    "no": "A",
+    "template": 0,
+    "term": "calib3",
+    "examples": [
+      {
+        "input": [
+          "l",
+          "lllh"
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "hjlh",
+          "hjl"
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "j",
+          "khkh"
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "khlk",
+          "kkl"
+        ],
+        "truth": false,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "dev-length-04",
+    "family": "length",
+    "direction": 0,
+    "yes": "A",
+    "no": "B",
+    "template": 1,
+    "term": "calib4",
+    "examples": [
+      {
+        "input": [
+          "khh",
+          "hk"
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "k",
+          "lkkl"
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "khkk",
+          "khh"
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "k",
+          "lh"
+        ],
+        "truth": false,
+        "answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "dev-length-05",
+    "family": "length",
+    "direction": 0,
+    "yes": "B",
+    "no": "A",
+    "template": 1,
+    "term": "calib5",
+    "examples": [
+      {
+        "input": [
+          "hk",
+          "lll"
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "jjh",
+          "hh"
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "jlk",
+          "k"
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "kk",
+          "jlk"
+        ],
+        "truth": false,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "dev-length-06",
+    "family": "length",
+    "direction": 1,
+    "yes": "A",
+    "no": "B",
+    "template": 1,
+    "term": "calib6",
+    "examples": [
+      {
+        "input": [
+          "jk",
+          "k"
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "hl",
+          "hklj"
+        ],
+        "truth": true,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "jklh",
+          "j"
+        ],
+        "truth": false,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "jl",
+          "jhjh"
+        ],
+        "truth": true,
+        "answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "dev-length-07",
+    "family": "length",
+    "direction": 1,
+    "yes": "B",
+    "no": "A",
+    "template": 1,
+    "term": "calib7",
+    "examples": [
+      {
+        "input": [
+          "ljkl",
+          "klj"
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "jk",
+          "h"
+        ],
+        "truth": false,
+        "answer": "A"
+      },
+      {
+        "input": [
+          "k",
+          "hj"
+        ],
+        "truth": true,
+        "answer": "B"
+      },
+      {
+        "input": [
+          "lhl",
+          "kkkk"
+        ],
+        "truth": true,
+        "answer": "B"
+      }
+    ]
+  }
+]

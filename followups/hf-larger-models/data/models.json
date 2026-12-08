@@ -1,0 +1,4 @@
+{
+  "qwen8": {"model": "Qwen/Qwen3-8B", "revision": "b968826d9c46dd6066d109eabc6255188de91218", "enable_thinking": false},
+  "mistral7": {"model": "mistralai/Mistral-7B-Instruct-v0.3", "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71"}
+}

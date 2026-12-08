@@ -1,0 +1,28 @@
+{
+  "frozen_utc": "2026-12-08T02:28:49.300205+00:00",
+  "neural_forwards_before_freeze": 0,
+  "cloud_jobs_submitted": 0,
+  "files": {
+    "PREREGISTRATION.md": "44820ec19e222b267c41d48ecf9a3f83ab2adc3443217c9f65bf751d6134af9c",
+    "data/deployment_sources.json": "fce10dfc0896ae479ce7f68557dce26ad65cb1cf7abfaf922d970c1ff8ba8c3b",
+    "data/dev_probes.json": "d434bd18889356b7037084b73c474ec0bae002b67b197494e9442c15c3f81f9d",
+    "data/dev_worlds.json": "431fe0b137844b4fdbb5d9380b1c688bfa44355cdbfb9ca870cc9e4900746311",
+    "data/instrument_preflight.json": "7a24e54519b983261955b71f1ffab21536dd537b1463284bb35d8ab0b7cc8791",
+    "data/main_probes.json": "f96f2d3946176adc2850501ccc8ec133d8eeb9da27bf023008463ed2a1ee014f",
+    "data/main_worlds.json": "412bb370ccddceb3218ff5486a5afbe1c7480c5266d55d1e32cb1cab3c534e2a",
+    "data/mistral7_encoded.json": "f9786697e664f471aaa87d847ffd4a9bb906f5b7d4e8a0c0f8459367c21ad6b8",
+    "data/models.json": "abe716bfd7b654e8d2a7ce4240af1a85f11b0902349765a0704f03306e80d571",
+    "data/preflight.json": "db8fa74dfc6f1c2aa76e00bfb06bbfa3e14d219f68dffe805b58ca8d14d2d0d8",
+    "data/provenance.json": "90615074680ac188023d8ed86cd1d2b563678847d543e07b811e525debab3789",
+    "data/qwen8_encoded.json": "7b860d28e270075ed526d29e64545dcd59f47a33dd1b3eaede1da3a5366c332c",
+    "data/tokenization.json": "7d466e5ac0632e35eb1ce6629dd0f10a48b986aebc7639d1a65a8636239d6c55",
+    "requirements.txt": "7d57d52cbb1ba78a359cf9f4bb78f10ec7f7ef5d88cb88c329e1f654657de30d",
+    "src/analyze.py": "f9511e41a681df1a2dee4680b29ae57c6dd7d3247890853216650b19efc6932f",
+    "src/cloud_run.py": "31ab05e8dd07985ee7ddb91bd6aba83702b6a9e87c99e70cf2bc8a476c3a4cde",
+    "src/collect.py": "c92d0352650cde5db4eb26812529b80dd2b6948b44ab2accb0b3543e94c3f38f",
+    "src/make_submission.py": "bd7fccbfc3f58fd0ad792f20b8e69000f23676bc1e9dec6a960f2b9abdb231a1",
+    "src/prepare.py": "84fe6191ed79041191912bf981f85342f57abd8d8f9d5e865b095b01ea568ee9",
+    "src/selfcheck.py": "4b38fd4cbc77b8070e4be3a13dd1c65a64d68086f98bd0615ede3fd81fd3144e",
+    "src/verify.py": "1b706677a51e1d372c4af476a2c32f1c3e8b5b8dc72b3226edfa3828b2201f93"
+  }
+}

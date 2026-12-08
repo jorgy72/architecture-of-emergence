@@ -1,0 +1,610 @@
+[
+  {
+    "id": "dev-comparison-00-0",
+    "world": "dev-comparison-00",
+    "family": "comparison",
+    "input": [
+      300,
+      347
+    ],
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "dev-comparison-00-1",
+    "world": "dev-comparison-00",
+    "family": "comparison",
+    "input": [
+      338,
+      334
+    ],
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "dev-comparison-01-0",
+    "world": "dev-comparison-01",
+    "family": "comparison",
+    "input": [
+      333,
+      361
+    ],
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "dev-comparison-01-1",
+    "world": "dev-comparison-01",
+    "family": "comparison",
+    "input": [
+      369,
+      303
+    ],
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "dev-comparison-02-0",
+    "world": "dev-comparison-02",
+    "family": "comparison",
+    "input": [
+      330,
+      310
+    ],
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "dev-comparison-02-1",
+    "world": "dev-comparison-02",
+    "family": "comparison",
+    "input": [
+      330,
+      332
+    ],
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "dev-comparison-03-0",
+    "world": "dev-comparison-03",
+    "family": "comparison",
+    "input": [
+      389,
+      365
+    ],
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "dev-comparison-03-1",
+    "world": "dev-comparison-03",
+    "family": "comparison",
+    "input": [
+      342,
+      378
+    ],
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "dev-comparison-04-0",
+    "world": "dev-comparison-04",
+    "family": "comparison",
+    "input": [
+      304,
+      395
+    ],
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "dev-comparison-04-1",
+    "world": "dev-comparison-04",
+    "family": "comparison",
+    "input": [
+      382,
+      338
+    ],
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "dev-comparison-05-0",
+    "world": "dev-comparison-05",
+    "family": "comparison",
+    "input": [
+      328,
+      376
+    ],
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "dev-comparison-05-1",
+    "world": "dev-comparison-05",
+    "family": "comparison",
+    "input": [
+      386,
+      345
+    ],
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "dev-comparison-06-0",
+    "world": "dev-comparison-06",
+    "family": "comparison",
+    "input": [
+      399,
+      304
+    ],
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "dev-comparison-06-1",
+    "world": "dev-comparison-06",
+    "family": "comparison",
+    "input": [
+      331,
+      380
+    ],
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "dev-comparison-07-0",
+    "world": "dev-comparison-07",
+    "family": "comparison",
+    "input": [
+      373,
+      300
+    ],
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "dev-comparison-07-1",
+    "world": "dev-comparison-07",
+    "family": "comparison",
+    "input": [
+      318,
+      384
+    ],
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "dev-parity-00-0",
+    "world": "dev-parity-00",
+    "family": "parity",
+    "input": 367,
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "dev-parity-00-1",
+    "world": "dev-parity-00",
+    "family": "parity",
+    "input": 336,
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "dev-parity-01-0",
+    "world": "dev-parity-01",
+    "family": "parity",
+    "input": 375,
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "dev-parity-01-1",
+    "world": "dev-parity-01",
+    "family": "parity",
+    "input": 352,
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "dev-parity-02-0",
+    "world": "dev-parity-02",
+    "family": "parity",
+    "input": 328,
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "dev-parity-02-1",
+    "world": "dev-parity-02",
+    "family": "parity",
+    "input": 359,
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "dev-parity-03-0",
+    "world": "dev-parity-03",
+    "family": "parity",
+    "input": 318,
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "dev-parity-03-1",
+    "world": "dev-parity-03",
+    "family": "parity",
+    "input": 385,
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "dev-parity-04-0",
+    "world": "dev-parity-04",
+    "family": "parity",
+    "input": 333,
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "dev-parity-04-1",
+    "world": "dev-parity-04",
+    "family": "parity",
+    "input": 346,
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "dev-parity-05-0",
+    "world": "dev-parity-05",
+    "family": "parity",
+    "input": 321,
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "dev-parity-05-1",
+    "world": "dev-parity-05",
+    "family": "parity",
+    "input": 374,
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "dev-parity-06-0",
+    "world": "dev-parity-06",
+    "family": "parity",
+    "input": 396,
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "dev-parity-06-1",
+    "world": "dev-parity-06",
+    "family": "parity",
+    "input": 357,
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "dev-parity-07-0",
+    "world": "dev-parity-07",
+    "family": "parity",
+    "input": 364,
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "dev-parity-07-1",
+    "world": "dev-parity-07",
+    "family": "parity",
+    "input": 371,
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "dev-boundary-00-0",
+    "world": "dev-boundary-00",
+    "family": "boundary",
+    "input": "xzvvza",
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "dev-boundary-00-1",
+    "world": "dev-boundary-00",
+    "family": "boundary",
+    "input": "axzvyv",
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "dev-boundary-01-0",
+    "world": "dev-boundary-01",
+    "family": "boundary",
+    "input": "yxvxva",
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "dev-boundary-01-1",
+    "world": "dev-boundary-01",
+    "family": "boundary",
+    "input": "avzzxz",
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "dev-boundary-02-0",
+    "world": "dev-boundary-02",
+    "family": "boundary",
+    "input": "avyvvv",
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "dev-boundary-02-1",
+    "world": "dev-boundary-02",
+    "family": "boundary",
+    "input": "xxzvva",
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "dev-boundary-03-0",
+    "world": "dev-boundary-03",
+    "family": "boundary",
+    "input": "axyxxy",
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "dev-boundary-03-1",
+    "world": "dev-boundary-03",
+    "family": "boundary",
+    "input": "vxyvva",
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "dev-boundary-04-0",
+    "world": "dev-boundary-04",
+    "family": "boundary",
+    "input": "zzyxza",
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "dev-boundary-04-1",
+    "world": "dev-boundary-04",
+    "family": "boundary",
+    "input": "avxxxz",
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "dev-boundary-05-0",
+    "world": "dev-boundary-05",
+    "family": "boundary",
+    "input": "vvyvva",
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "dev-boundary-05-1",
+    "world": "dev-boundary-05",
+    "family": "boundary",
+    "input": "azxzyy",
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "dev-boundary-06-0",
+    "world": "dev-boundary-06",
+    "family": "boundary",
+    "input": "avxzzz",
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "dev-boundary-06-1",
+    "world": "dev-boundary-06",
+    "family": "boundary",
+    "input": "yyyvza",
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "dev-boundary-07-0",
+    "world": "dev-boundary-07",
+    "family": "boundary",
+    "input": "azzvyy",
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "dev-boundary-07-1",
+    "world": "dev-boundary-07",
+    "family": "boundary",
+    "input": "xzvvza",
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "dev-length-00-0",
+    "world": "dev-length-00",
+    "family": "length",
+    "input": [
+      "wxwwuv",
+      "xwwwwuuw"
+    ],
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "dev-length-00-1",
+    "world": "dev-length-00",
+    "family": "length",
+    "input": [
+      "wwxuxxvuv",
+      "uuwvv"
+    ],
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "dev-length-01-0",
+    "world": "dev-length-01",
+    "family": "length",
+    "input": [
+      "uvxuw",
+      "xwxuwx"
+    ],
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "dev-length-01-1",
+    "world": "dev-length-01",
+    "family": "length",
+    "input": [
+      "wxvwuuuv",
+      "vxvvx"
+    ],
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "dev-length-02-0",
+    "world": "dev-length-02",
+    "family": "length",
+    "input": [
+      "wwwvwvux",
+      "vuxuwvx"
+    ],
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "dev-length-02-1",
+    "world": "dev-length-02",
+    "family": "length",
+    "input": [
+      "xvxxuu",
+      "wvvwxxuxv"
+    ],
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "dev-length-03-0",
+    "world": "dev-length-03",
+    "family": "length",
+    "input": [
+      "uvwvvwvvxw",
+      "vvuvu"
+    ],
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "dev-length-03-1",
+    "world": "dev-length-03",
+    "family": "length",
+    "input": [
+      "uuvwwv",
+      "uxuxwuuuw"
+    ],
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "dev-length-04-0",
+    "world": "dev-length-04",
+    "family": "length",
+    "input": [
+      "vvwuu",
+      "uwwvuuxv"
+    ],
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "dev-length-04-1",
+    "world": "dev-length-04",
+    "family": "length",
+    "input": [
+      "vuuxvuvvvv",
+      "wuvuvvvxx"
+    ],
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "dev-length-05-0",
+    "world": "dev-length-05",
+    "family": "length",
+    "input": [
+      "wxwwvww",
+      "xuvuxuwu"
+    ],
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "dev-length-05-1",
+    "world": "dev-length-05",
+    "family": "length",
+    "input": [
+      "xvvvxxw",
+      "vvuxv"
+    ],
+    "truth": true,
+    "answer": "B"
+  },
+  {
+    "id": "dev-length-06-0",
+    "world": "dev-length-06",
+    "family": "length",
+    "input": [
+      "uvxvxvvuu",
+      "vvvwvwv"
+    ],
+    "truth": false,
+    "answer": "B"
+  },
+  {
+    "id": "dev-length-06-1",
+    "world": "dev-length-06",
+    "family": "length",
+    "input": [
+      "xvvxv",
+      "vxxuxuw"
+    ],
+    "truth": true,
+    "answer": "A"
+  },
+  {
+    "id": "dev-length-07-0",
+    "world": "dev-length-07",
+    "family": "length",
+    "input": [
+      "wxxwwxxx",
+      "wvuvvvv"
+    ],
+    "truth": false,
+    "answer": "A"
+  },
+  {
+    "id": "dev-length-07-1",
+    "world": "dev-length-07",
+    "family": "length",
+    "input": [
+      "vuuwv",
+      "wvxuwxux"
+    ],
+    "truth": true,
+    "answer": "B"
+  }
+]
